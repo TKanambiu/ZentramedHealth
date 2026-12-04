@@ -13,7 +13,7 @@ export const Route = createFileRoute("/featured-products")({
       {
         name: "description",
         content:
-          "Zentramed Health featured equipment: free WT-T6000S hemodialysis machine placement programme, VQ200 qPCR system, HIV 1+2 rapid test kits and the AST-1000 ophthalmic workstation.",
+          "Zentramed Health featured equipment: free W-T6008S hemodialysis machine placement programme, VQ200 qPCR system, HIV 1+2 rapid test kits and the AST-1000 ophthalmic workstation.",
       },
       { property: "og:title", content: "Featured Products — Zentramed Health" },
       {
@@ -99,11 +99,11 @@ function FeaturedProductsPage() {
                 Free Hemodialysis Machine Placement Program
               </h2>
               <p className="mt-2 text-lg font-semibold text-foreground">
-                Hemodialysis Device — Model WT-T6000S (Online HDF)
+                Hemodialysis Device — Model W-T6008S (Online HDF)
               </p>
               <p className="mt-4 text-muted-foreground">
                 Increase your dialysis capacity without the burden of a large upfront investment. We
-                place the WT-T6000S (Online HDF) hemodialysis device in eligible hospitals and dialysis
+                place the W-T6008S (Online HDF) hemodialysis device in eligible hospitals and dialysis
                 centres at no initial cost through our Equipment Placement Program.
               </p>
               <div className="mt-6 rounded-xl border-2 border-featured bg-background p-5">
@@ -111,13 +111,13 @@ function FeaturedProductsPage() {
                 <div className="mt-1 font-display text-3xl font-bold text-brand">KES 0 upfront</div>
                 <div className="mt-1 text-sm text-muted-foreground">Ownership transfers after 5 years · consumables agreement applies</div>
               </div>
-              <Enquire product="WT-T6000S Hemodialysis Placement Program" className="mt-6" />
+              <Enquire product="W-T6008S Hemodialysis Placement Program" className="mt-6" />
             </div>
 
             <div className="grid gap-6 lg:col-span-7 lg:grid-cols-2">
               <SafeImg
                 src="/hero4.webp"
-                alt="WT-T6000S Online HDF hemodialysis machine"
+                alt="W-T6008S Online HDF hemodialysis machine"
                 className="col-span-full h-72 w-full rounded-xl bg-white object-contain p-4 shadow-[var(--shadow-card)]"
               />
               <div className="rounded-xl bg-background p-6 shadow-[var(--shadow-card)]">
@@ -135,7 +135,7 @@ function FeaturedProductsPage() {
                 <h3 className="font-display text-lg font-semibold text-brand">How the Program Works</h3>
                 <ol className="mt-4 space-y-4">
                   {[
-                    "Your hospital receives a WT-T6000S (Online HDF) hemodialysis machine at no upfront cost.",
+                    "Your hospital receives a W-T6008S (Online HDF) hemodialysis machine at no upfront cost.",
                     "The facility agrees to purchase its dialysis consumables from us for the duration of the agreement.",
                     "Approved hospitals may benefit from flexible payment terms for consumables based on agreed credit arrangements.",
                     "On successful completion of the five-year agreement, ownership of the machine transfers to your hospital at no additional cost.",
