@@ -1,4 +1,4 @@
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { loadEnvFile } from "node:process";
 try { loadEnvFile(".env"); } catch (e) { if (e.code !== "ENOENT") throw e; }
 const url = process.env.VITE_SUPABASE_URL;
@@ -27,9 +27,10 @@ const image = (value) => {
   try { const u = new URL(value); if (u.protocol === "https:" && !u.username && !u.password && !u.search && !u.hash) return u.href; } catch {}
   return null;
 };
+const verifiedOriginals = JSON.parse(readFileSync("src/data/catalogue-photo-fallbacks.json", "utf8"));
 const clean = rows.map(r => {
   if (!/^[a-z0-9-]+$/i.test(r.id) || typeof r.name !== "string" || !r.name.trim() || !/^[a-z-]+$/.test(r.category_slug) || typeof r.subcategory !== "string") throw new Error("Invalid public product row");
-  return { id:r.id, name:r.name, category_slug:r.category_slug, subcategory:r.subcategory, image_url:image(r.image_url), sort_order:r.sort_order };
+  return { id:r.id, name:r.name, category_slug:r.category_slug, subcategory:r.subcategory, image_url:image(r.image_url) ?? (verifiedOriginals[r.id]?.name === r.name ? verifiedOriginals[r.id].path : null), sort_order:r.sort_order };
 });
 if (new Set(clean.map(r=>r.id)).size !== clean.length) throw new Error("Duplicate public product identifiers");
 writeFileSync("src/data/public-catalogue.generated.json", JSON.stringify(clean, null, 2)+"\n");
