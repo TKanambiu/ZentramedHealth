@@ -1300,7 +1300,7 @@
     "name": "Fetal Monitor",
     "category_slug": "neonatal-maternity",
     "subcategory": "Maternity Equipment",
-    "image_url": null,
+    "image_url": "/optimized/catalogue-original-fetal-monitor-aab05b05.webp",
     "sort_order": 191360845
   },
   {
@@ -1348,8 +1348,9 @@
     "name": "Steam Sterilizer",
     "category_slug": "laboratory-diagnostics",
     "subcategory": "Core Lab Equipment",
-    "image_url": null,
-    "sort_order": 191360851
+    "image_url": "/optimized/catalogue-cc0-external-3-2130bc2d.webp",
+    "sort_order": 191360851,
+    "representative_photo": true
   },
   {
     "id": "58118797-d710-4e7f-9e1c-1af904381e22",
@@ -1612,7 +1613,7 @@
     "name": "Survival Rescue Blanket",
     "category_slug": "theater-emergency",
     "subcategory": "Emergency & Biohazard",
-    "image_url": null,
+    "image_url": "/optimized/catalogue-original-rescue-blanket-b-ed1a8ab7.webp",
     "sort_order": 191360884
   },
   {
@@ -1620,15 +1621,16 @@
     "name": "Stretcher",
     "category_slug": "theater-emergency",
     "subcategory": "Emergency & Biohazard",
-    "image_url": null,
-    "sort_order": 191360885
+    "image_url": "/optimized/catalogue-cc0-external-0-8192ceff.webp",
+    "sort_order": 191360885,
+    "representative_photo": true
   },
   {
     "id": "657827fb-fbf3-44f8-81f5-98f81975f812",
     "name": "Suction Machine",
     "category_slug": "respiratory-oxygen",
     "subcategory": "Respiratory Care",
-    "image_url": null,
+    "image_url": "/optimized/catalogue-original-suction-machine-657827fb.webp",
     "sort_order": 191360886
   },
   {
@@ -1636,7 +1638,7 @@
     "name": "Suction Catheter",
     "category_slug": "respiratory-oxygen",
     "subcategory": "Respiratory Care",
-    "image_url": null,
+    "image_url": "/optimized/catalogue-original-suction-cat-ce59f7c1.webp",
     "sort_order": 191360887
   },
   {
@@ -1676,8 +1678,9 @@
     "name": "Adjustable Trial Frame",
     "category_slug": "imaging-radiology",
     "subcategory": "Eye Examination & Refraction",
-    "image_url": null,
-    "sort_order": 191360892
+    "image_url": "/optimized/catalogue-cc0-external-4-7272f797.webp",
+    "sort_order": 191360892,
+    "representative_photo": true
   },
   {
     "id": "c36143be-e0ac-46f4-88a1-8f8d86297d56",

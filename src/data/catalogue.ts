@@ -1,5 +1,6 @@
 export type Product = {
   id?: string;
+  representativePhoto?: boolean;
   name: string;
   /** Retail price in KES */
   price: number;

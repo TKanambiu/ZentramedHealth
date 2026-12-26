@@ -12,13 +12,15 @@ export type DbProduct = {
   price: number;
   reseller: number | null;
   image_url: string | null;
+  representative_photo?: boolean;
   sort_order: number;
 };
 
-const verifiedOriginals: Record<string, {name: string; path: string}> = photoFallbacks;
+const verifiedOriginals: Record<string, {name: string; path: string; representative?: boolean}> = photoFallbacks;
 function originalPhoto(row: {id: string; name: string; image_url: string | null}) {
+  if (row.image_url) return { image_url: row.image_url, representative_photo: false };
   const original = verifiedOriginals[row.id];
-  return row.image_url || (original?.name === row.name ? original.path : null);
+  return original?.name === row.name ? { image_url: original.path, representative_photo: original.representative === true } : { image_url: null, representative_photo: false };
 }
 
 export const productsQueryKey = ["db-products"];
@@ -30,7 +32,7 @@ export async function fetchDbProducts(): Promise<DbProduct[]> {
     .order("sort_order", { ascending: true })
     .limit(5000);
   if (error) throw error;
-  return (data ?? []).map((r: any) => ({ ...r, image_url: originalPhoto(r), price: Number(r.price), reseller: r.reseller == null ? null : Number(r.reseller) }));
+  return (data ?? []).map((r: any) => ({ ...r, ...originalPhoto(r), price: Number(r.price), reseller: r.reseller == null ? null : Number(r.reseller) }));
 }
 
 /** Builds categories from saved products; falls back to the built-in list when nothing is saved yet. */
@@ -50,7 +52,7 @@ export function buildCategories(rows: DbProduct[] | undefined): Category[] {
           name,
           products: mine
             .filter((r) => r.subcategory === name)
-            .map((r) => ({ id: r.id, name: r.name, price: r.price, reseller: r.reseller ?? undefined, image: r.image_url ?? undefined })),
+            .map((r) => ({ id: r.id, name: r.name, price: r.price, reseller: r.reseller ?? undefined, image: r.image_url ?? undefined, representativePhoto: r.representative_photo })),
         }))
         .filter((s) => s.products.length > 0),
     };

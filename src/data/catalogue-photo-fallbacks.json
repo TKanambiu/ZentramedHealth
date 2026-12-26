@@ -142,5 +142,45 @@
   "44b677a7-0b18-47ce-a11a-0f20ea5e92ec": {
     "name": "PermaNet 2.0 Mosquito Net",
     "path": "/optimized/catalogue-original-img_0331-44b677a7.webp"
+  },
+  "ce59f7c1-0c4c-4537-a60d-7fb56a964447": {
+    "name": "Suction Catheter",
+    "path": "/optimized/catalogue-original-suction-cat-ce59f7c1.webp"
+  },
+  "657827fb-fbf3-44f8-81f5-98f81975f812": {
+    "name": "Suction Machine",
+    "path": "/optimized/catalogue-original-suction-machine-657827fb.webp"
+  },
+  "aab05b05-03c1-4ddd-adcc-563af24faf9c": {
+    "name": "Fetal Monitor",
+    "path": "/optimized/catalogue-original-fetal-monitor-aab05b05.webp"
+  },
+  "ed1a8ab7-996e-4143-8f9c-aa0c37b5bfa3": {
+    "name": "Survival Rescue Blanket",
+    "path": "/optimized/catalogue-original-rescue-blanket-b-ed1a8ab7.webp"
+  },
+  "8192ceff-9509-4822-8e3a-e1b62ea29b4d": {
+    "name": "Stretcher",
+    "path": "/optimized/catalogue-cc0-external-0-8192ceff.webp",
+    "representative": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Stretcher.jpg",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Twicebefore"
+  },
+  "2130bc2d-ae87-4d56-b880-7dcc05d1ac20": {
+    "name": "Steam Sterilizer",
+    "path": "/optimized/catalogue-cc0-external-3-2130bc2d.webp",
+    "representative": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Autoclave_machine_at_University_For_Development_Laboratory.jpg",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Issahaku Tidow"
+  },
+  "7272f797-c9fc-4657-abba-58c4bdeda677": {
+    "name": "Adjustable Trial Frame",
+    "path": "/optimized/catalogue-cc0-external-4-7272f797.webp",
+    "representative": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Trial_frame.jpg",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Fatimah Bello"
   }
 }
