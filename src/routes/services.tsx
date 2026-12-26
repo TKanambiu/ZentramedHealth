@@ -1,3 +1,4 @@
+import { canonical } from "@/lib/product-seo";
 import { OptimizedImage } from "@/components/optimized-image";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
@@ -8,7 +9,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowUpRight } from "lucide-react";
 
 export const Route = createFileRoute("/services")({
-  head: () => ({ meta: [
+  head: () => ({ links: [canonical("/services")], meta: [
     { title: "Healthcare Equipment & Supply Services | Zentramed Health" },
     { name: "description", content: "Explore Zentramed Health installation, maintenance, operator training, humanitarian supply, custom sourcing and regional delivery services." },
     { property: "og:title", content: "Zentramed Health Services | From Sourcing to Support" },

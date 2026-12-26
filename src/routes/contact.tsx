@@ -1,3 +1,4 @@
+import { canonical } from "@/lib/product-seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
@@ -9,6 +10,7 @@ import { useState, type FormEvent } from "react";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
+    links: [canonical("/contact")],
     meta: [
       { title: "Contact Us | Zentramed Health Nairobi" },
       { name: "description", content: "Contact Zentramed Health for medical equipment quotes, orders and technical support. Based at Bazaar Plaza, Nairobi, Kenya." },

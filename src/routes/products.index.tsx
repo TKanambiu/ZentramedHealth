@@ -6,6 +6,8 @@ import { whatsappLink } from "@/lib/whatsapp";
 import { PageHero } from "./about";
 import { formatKES } from "@/data/catalogue";
 import { useLiveCategories } from "@/lib/live-catalogue";
+import { canonical } from "@/lib/product-seo";
+import { supplyTopics } from "@/data/supply-topics";
 import { useEffect, useMemo, useState } from "react";
 import { Search, MessageCircle, ArrowRight } from "lucide-react";
 
@@ -14,6 +16,7 @@ export const Route = createFileRoute("/products/")({
     q: typeof s.q === "string" ? s.q : undefined,
   }),
   head: () => ({
+    links: [canonical("/products")],
     meta: [
       { title: "Products | Zentramed Health Medical Supplies" },
       { name: "description", content: "Browse Zentramed Health's full catalogue — PPE, lab diagnostics, imaging, oxygen therapy, hospital furniture, neonatal & surgical theatre equipment." },
@@ -104,6 +107,12 @@ function ProductsPage() {
           ))}
         </div>
 
+        <section className="mt-12 border-t border-border pt-8" aria-labelledby="sourcing-topics">
+          <h2 id="sourcing-topics" className="font-display text-2xl font-bold text-brand">Shop by procurement need</h2>
+          <div className="mt-4 grid gap-3 md:grid-cols-2">
+            {supplyTopics.map(topic => <Link key={topic.slug} to="/supplies/$topic" params={{topic:topic.slug}} className="rounded-lg border border-border bg-background p-4 font-semibold text-brand hover:border-brand hover:underline">{topic.title}</Link>)}
+          </div>
+        </section>
         <div className="mt-14 rounded-xl bg-brand p-8 text-brand-foreground">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>

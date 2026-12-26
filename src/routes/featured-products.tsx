@@ -1,3 +1,4 @@
+import { canonical } from "@/lib/product-seo";
 import { OptimizedImage } from "@/components/optimized-image";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
@@ -8,6 +9,7 @@ import { COMPANY, formatKES } from "@/data/catalogue";
 
 export const Route = createFileRoute("/featured-products")({
   head: () => ({
+    links: [canonical("/featured-products")],
     meta: [
       { title: "Featured Products | Dialysis, qPCR, HIV Kits & Ophthalmic" },
       {
