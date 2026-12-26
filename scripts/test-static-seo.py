@@ -11,6 +11,10 @@ from xml.etree import ElementTree as ET
 root = Path("dist")
 base = "https://www.zentramedhealth.co.ke"
 snapshot = json.loads(Path("src/data/public-catalogue.generated.json").read_text())
+photo_fallbacks = json.loads(Path("src/data/catalogue-photo-fallbacks.json").read_text())
+for original in photo_fallbacks.values():
+    assert (root / original["path"].lstrip("/")).is_file(), "Missing verified original photo"
+
 ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 urls = [n.text for n in ET.parse(root / "sitemap.xml").findall(".//s:loc", ns)]
 assert len(urls) == len(set(urls)), "Duplicate sitemap URL"
