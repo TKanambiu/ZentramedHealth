@@ -16,8 +16,8 @@ export const Route = createFileRoute("/product/$productSlug")({
     if (typeof window !== "undefined") {
       const row = (await fetchDbProducts()).find(p => productSlug(p.name, p.id) === params.productSlug);
       if (row) {
-        const { id, name, category_slug, subcategory, image_url, sort_order } = row;
-        return { product: { id, name, category_slug, subcategory, image_url, sort_order } };
+        const { id, name, category_slug, subcategory, image_url, sort_order, representative_photo } = row;
+        return { product: { id, name, category_slug, subcategory, image_url, sort_order, representative_photo } };
       }
     }
     throw notFound();
@@ -36,9 +36,9 @@ export const Route = createFileRoute("/product/$productSlug")({
         { property: "og:title", content: p.name + " | Zentramed Health" },
         { property: "og:description", content: description },
         { property: "og:url", content: url },
-        ...(p.image_url ? [{ property: "og:image", content: absoluteImage(p.image_url) }] : []),
+        ...(p.image_url && !p.representative_photo ? [{ property: "og:image", content: absoluteImage(p.image_url) }] : []),
       ],
-      scripts: [jsonLd({ "@context": "https://schema.org", "@type": "Product", name: p.name, url, category, description, ...(p.image_url ? { image: absoluteImage(p.image_url) } : {}) })],
+      scripts: [jsonLd({ "@context": "https://schema.org", "@type": "Product", name: p.name, url, category, description, ...(p.image_url && !p.representative_photo ? { image: absoluteImage(p.image_url) } : {}) })],
     };
   },
   notFoundComponent: () => <div><SiteHeader/><main className="mx-auto max-w-4xl px-4 py-16"><h1 className="text-3xl font-bold">Product not found</h1><Link to="/products">Browse the catalogue</Link></main><SiteFooter/></div>,
@@ -64,10 +64,11 @@ function ProductPage() {
         {removed ? <section><h1 className="text-3xl font-bold">Product no longer listed</h1><p className="mt-4">Browse the current catalogue for alternatives.</p><Link to="/products" className="mt-4 inline-block text-brand font-semibold">View products</Link></section> :
         <div className="grid gap-8 md:grid-cols-2 lg:gap-14">
           <div className="aspect-[4/3] grid place-items-center rounded-xl border border-border bg-white p-6 overflow-hidden">
-            {p.image_url ? <OptimizedImage src={p.image_url} alt={p.name} sizes="(min-width: 768px) 50vw, 100vw" width={800} height={600} loading="eager" className="h-full w-full object-contain"/> :
+            {p.image_url ? <OptimizedImage src={p.image_url} alt={p.representative_photo ? "Representative example of " + p.name : p.name} sizes="(min-width: 768px) 50vw, 100vw" width={800} height={600} loading="eager" className="h-full w-full object-contain"/> :
              <p className="text-sm text-muted-foreground">Product photo not available</p>}
           </div>
           <section>
+            {p.representative_photo && <p className="mb-3 text-sm text-muted-foreground">Representative image (not the exact stock model).</p>}
             <p className="text-sm font-semibold uppercase tracking-wide text-brand">{p.subcategory}</p>
             <h1 className="mt-2 font-display text-3xl font-bold text-foreground md:text-4xl">{p.name}</h1>
             <p className="mt-4 text-muted-foreground">Listed in {category?.name ?? p.subcategory} at Zentramed Health, Nairobi, Kenya. Contact our sales team for current availability and the exact model, pack size or specifications.</p>

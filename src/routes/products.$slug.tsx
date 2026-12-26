@@ -146,7 +146,7 @@ function CategoryPage() {
                             <OptimizedImage
                               src={prod.image}
                               sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
-                              alt={prod.name}
+                              alt={prod.representativePhoto ? "Representative example of " + prod.name : prod.name}
                               loading="lazy"
                               width={800}
                               height={600}
@@ -164,6 +164,7 @@ function CategoryPage() {
                             {prod.id ? <Link to="/product/$productSlug" params={{productSlug: productSlug(prod.name, prod.id)}} className="hover:underline">{prod.name}</Link> : prod.name}
                           </h3>
                           <div className="mt-1 text-xs text-muted-foreground">{category.name}</div>
+                          {prod.representativePhoto && <p className="mt-1 text-xs text-muted-foreground">Representative image (not the exact stock model).</p>}
                           <div className="mt-3 flex items-end justify-between gap-2">
                             <div>
                               <div className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">
