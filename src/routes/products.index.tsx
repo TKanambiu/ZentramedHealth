@@ -7,6 +7,8 @@ import { PageHero } from "./about";
 import { formatKES } from "@/data/catalogue";
 import { useLiveCategories } from "@/lib/live-catalogue";
 import { canonical } from "@/lib/product-seo";
+import { procurementPackages } from "@/data/procurement-packages";
+import { productMatches } from "@/lib/rfq";
 import { supplyTopics } from "@/data/supply-topics";
 import { useEffect, useMemo, useState } from "react";
 import { Search, MessageCircle, ArrowRight } from "lucide-react";
@@ -35,8 +37,8 @@ function ProductsPage() {
   useEffect(() => { if (initialQ !== undefined) setQ(initialQ); }, [initialQ]);
   const CATEGORIES = useLiveCategories();
   const products = useMemo(() => CATEGORIES.flatMap((c) => c.subcategories.flatMap((s) => s.products.map((prod) => ({ ...prod, category: c.name, categorySlug: c.slug })))), [CATEGORIES]);
-  const filtered = q
-    ? products.filter((p) => p.name.toLowerCase().includes(q.toLowerCase()))
+  const filtered = q.trim()
+    ? products.filter((p) => productMatches(p.name,p.category,q))
     : [];
 
   return (
@@ -44,6 +46,7 @@ function ProductsPage() {
       <SiteHeader />
       <PageHero title="Product Catalogue" subtitle={`${CATEGORIES.length} categories · ${products.length} listed products`} />
       <section className="mx-auto max-w-7xl px-4 py-10">
+        <div className="mb-7 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-brand/25 bg-muted/30 p-4"><div><h2 className="font-display text-lg font-bold text-brand">Ordering multiple products?</h2><p className="text-sm text-muted-foreground">Build a consolidated request with quantities and specifications.</p></div><Link to="/request-quote" className="rounded-md bg-brand px-4 py-3 text-sm font-semibold text-brand-foreground">Build a quotation</Link></div>
         <div className="mb-8 flex items-center gap-3 rounded-xl border-2 border-brand bg-background px-4 py-3 shadow-md ring-4 ring-brand/10 focus-within:ring-brand/25">
           <Search className="h-5 w-5 text-brand" />
           <input
@@ -55,7 +58,7 @@ function ProductsPage() {
         </div>
 
 
-        {q && (
+        {q.trim() && (
           <div className="mb-10 rounded-xl border border-border bg-muted/30 p-4">
             <div className="text-sm font-semibold text-brand">
               {filtered.length} result{filtered.length === 1 ? "" : "s"} for "{q}"
@@ -113,6 +116,8 @@ function ProductsPage() {
             {supplyTopics.map(topic => <Link key={topic.slug} to="/supplies/$topic" params={{topic:topic.slug}} className="rounded-lg border border-border bg-background p-4 font-semibold text-brand hover:border-brand hover:underline">{topic.title}</Link>)}
           </div>
         </section>
+        <section className="mt-12 border-t border-border pt-8" aria-labelledby="package-topics"><h2 id="package-topics" className="font-display text-2xl font-bold text-brand">Procurement checklists</h2><div className="mt-4 grid gap-3 md:grid-cols-2">{procurementPackages.map(p=><Link key={p.slug} to="/procurement/$package" params={{package:p.slug}} className="rounded-lg border border-border bg-background p-4 font-semibold text-brand hover:underline">{p.title}</Link>)}</div></section>
+        <Link to="/buying-guides" className="mt-7 inline-block font-semibold text-brand hover:underline">Read product buying guides</Link>
         <div className="mt-14 rounded-xl bg-brand p-8 text-brand-foreground">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>

@@ -12,9 +12,12 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AdminRouteImport } from './routes/admin'
+import { Route as BuyingGuidesRouteImport } from './routes/buying-guides'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FeaturedProductsRouteImport } from './routes/featured-products'
+import { Route as RequestQuoteRouteImport } from './routes/request-quote'
 import { Route as ServicesRouteImport } from './routes/services'
+import { Route as ProcurementPackageRouteImport } from './routes/procurement.$package'
 import { Route as ProductProductSlugRouteImport } from './routes/product.$productSlug'
 import { Route as ProductsIndexRouteImport } from './routes/products.index'
 import { Route as ProductsSlugRouteImport } from './routes/products.$slug'
@@ -35,6 +38,11 @@ const AdminRoute = AdminRouteImport.update({
   path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BuyingGuidesRoute = BuyingGuidesRouteImport.update({
+  id: '/buying-guides',
+  path: '/buying-guides',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
@@ -45,9 +53,19 @@ const FeaturedProductsRoute = FeaturedProductsRouteImport.update({
   path: '/featured-products',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RequestQuoteRoute = RequestQuoteRouteImport.update({
+  id: '/request-quote',
+  path: '/request-quote',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesRoute = ServicesRouteImport.update({
   id: '/services',
   path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProcurementPackageRoute = ProcurementPackageRouteImport.update({
+  id: '/procurement/$package',
+  path: '/procurement/$package',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ProductProductSlugRoute = ProductProductSlugRouteImport.update({
@@ -75,9 +93,12 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/admin': typeof AdminRoute
+  '/buying-guides': typeof BuyingGuidesRoute
   '/contact': typeof ContactRoute
   '/featured-products': typeof FeaturedProductsRoute
+  '/request-quote': typeof RequestQuoteRoute
   '/services': typeof ServicesRoute
+  '/procurement/$package': typeof ProcurementPackageRoute
   '/product/$productSlug': typeof ProductProductSlugRoute
   '/products/$slug': typeof ProductsSlugRoute
   '/supplies/$topic': typeof SuppliesTopicRoute
@@ -87,9 +108,12 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/admin': typeof AdminRoute
+  '/buying-guides': typeof BuyingGuidesRoute
   '/contact': typeof ContactRoute
   '/featured-products': typeof FeaturedProductsRoute
+  '/request-quote': typeof RequestQuoteRoute
   '/services': typeof ServicesRoute
+  '/procurement/$package': typeof ProcurementPackageRoute
   '/product/$productSlug': typeof ProductProductSlugRoute
   '/products/$slug': typeof ProductsSlugRoute
   '/supplies/$topic': typeof SuppliesTopicRoute
@@ -100,9 +124,12 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/admin': typeof AdminRoute
+  '/buying-guides': typeof BuyingGuidesRoute
   '/contact': typeof ContactRoute
   '/featured-products': typeof FeaturedProductsRoute
+  '/request-quote': typeof RequestQuoteRoute
   '/services': typeof ServicesRoute
+  '/procurement/$package': typeof ProcurementPackageRoute
   '/product/$productSlug': typeof ProductProductSlugRoute
   '/products/$slug': typeof ProductsSlugRoute
   '/supplies/$topic': typeof SuppliesTopicRoute
@@ -114,9 +141,12 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/admin'
+    | '/buying-guides'
     | '/contact'
     | '/featured-products'
+    | '/request-quote'
     | '/services'
+    | '/procurement/$package'
     | '/product/$productSlug'
     | '/products/$slug'
     | '/supplies/$topic'
@@ -126,9 +156,12 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/admin'
+    | '/buying-guides'
     | '/contact'
     | '/featured-products'
+    | '/request-quote'
     | '/services'
+    | '/procurement/$package'
     | '/product/$productSlug'
     | '/products/$slug'
     | '/supplies/$topic'
@@ -138,9 +171,12 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/admin'
+    | '/buying-guides'
     | '/contact'
     | '/featured-products'
+    | '/request-quote'
     | '/services'
+    | '/procurement/$package'
     | '/product/$productSlug'
     | '/products/$slug'
     | '/supplies/$topic'
@@ -151,9 +187,12 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   AdminRoute: typeof AdminRoute
+  BuyingGuidesRoute: typeof BuyingGuidesRoute
   ContactRoute: typeof ContactRoute
   FeaturedProductsRoute: typeof FeaturedProductsRoute
+  RequestQuoteRoute: typeof RequestQuoteRoute
   ServicesRoute: typeof ServicesRoute
+  ProcurementPackageRoute: typeof ProcurementPackageRoute
   ProductProductSlugRoute: typeof ProductProductSlugRoute
   ProductsSlugRoute: typeof ProductsSlugRoute
   SuppliesTopicRoute: typeof SuppliesTopicRoute
@@ -183,6 +222,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/buying-guides': {
+      id: '/buying-guides'
+      path: '/buying-guides'
+      fullPath: '/buying-guides'
+      preLoaderRoute: typeof BuyingGuidesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/contact': {
       id: '/contact'
       path: '/contact'
@@ -197,11 +243,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FeaturedProductsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/request-quote': {
+      id: '/request-quote'
+      path: '/request-quote'
+      fullPath: '/request-quote'
+      preLoaderRoute: typeof RequestQuoteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services': {
       id: '/services'
       path: '/services'
       fullPath: '/services'
       preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/procurement/$package': {
+      id: '/procurement/$package'
+      path: '/procurement/$package'
+      fullPath: '/procurement/$package'
+      preLoaderRoute: typeof ProcurementPackageRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/product/$productSlug': {
@@ -239,9 +299,12 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   AdminRoute: AdminRoute,
+  BuyingGuidesRoute: BuyingGuidesRoute,
   ContactRoute: ContactRoute,
   FeaturedProductsRoute: FeaturedProductsRoute,
+  RequestQuoteRoute: RequestQuoteRoute,
   ServicesRoute: ServicesRoute,
+  ProcurementPackageRoute: ProcurementPackageRoute,
   ProductProductSlugRoute: ProductProductSlugRoute,
   ProductsSlugRoute: ProductsSlugRoute,
   SuppliesTopicRoute: SuppliesTopicRoute,
