@@ -1,3 +1,4 @@
+import { productMatches } from "@/lib/rfq";
 import { OptimizedImage } from "@/components/optimized-image";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
@@ -124,7 +125,7 @@ function CategoryPage() {
             </div>
             {category.subcategories.map((sub, si) => {
               const items = query
-                ? sub.products.filter((p) => p.name.toLowerCase().includes(query))
+                ? sub.products.filter((p) => productMatches(p.name, category.name, query))
                 : sub.products;
               if (query && items.length === 0) return null;
               return (
@@ -180,7 +181,7 @@ function CategoryPage() {
                               </div>
                             )}
                           </div>
-                          {prod.id && <Link to="/product/$productSlug" params={{productSlug: productSlug(prod.name, prod.id)}} className="mt-3 text-sm font-semibold text-brand hover:underline">Product details</Link>}
+                          {prod.id && <><Link to="/product/$productSlug" params={{productSlug: productSlug(prod.name, prod.id)}} className="mt-3 text-sm font-semibold text-brand hover:underline">Product details</Link><Link to="/request-quote" search={{item:prod.id}} className="mt-3 inline-flex items-center justify-center rounded-md border border-brand px-3 py-2 text-xs font-bold text-brand hover:bg-muted">Add to quotation</Link></>}
                           <a
                             href={whatsappLink(`Hi Zentramed Health, please send me a quote for: ${prod.name}${prod.price > 0 ? ` (${formatKES(prod.price)})` : ""}.`)}
                             target="_blank"
@@ -198,7 +199,7 @@ function CategoryPage() {
             })}
             {query &&
               category.subcategories.every(
-                (s) => s.products.filter((p) => p.name.toLowerCase().includes(query)).length === 0,
+                (s) => s.products.filter((p) => productMatches(p.name, category.name, query)).length === 0,
               ) && (
                 <div className="rounded-xl border border-border bg-muted/30 p-10 text-center text-muted-foreground">
                   No products in {category.name} match "{q}".

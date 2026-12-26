@@ -1,3 +1,4 @@
+import { productGuides } from "@/data/product-guides";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
@@ -53,6 +54,7 @@ function ProductPage() {
   const p = live ?? product;
   const category = getCategory(p.category_slug);
   const price = live?.price ?? 0;
+  const guide = productGuides[p.name];
   return (
     <div>
       <SiteHeader />
@@ -78,11 +80,13 @@ function ProductPage() {
               {live && live.reseller !== null && live.reseller > 0 && live.reseller < price && <p className="mt-2 font-semibold text-emerald-800">Offer {formatKES(live.reseller)}</p>}
               {isError && <p className="mt-2 text-sm text-muted-foreground">Live pricing is temporarily unavailable. Request a quote.</p>}
               <a className="mt-4 inline-flex items-center gap-2 rounded-md bg-brand px-5 py-3 font-bold text-brand-foreground" href={whatsappLink("Hi Zentramed Health, please send me a quote for: " + p.name + (price > 0 ? " (" + formatKES(price) + ")" : "") + ".")} target="_blank" rel="noopener noreferrer"><MessageCircle className="h-5 w-5"/>Order via WhatsApp</a>
+              <Link to="/request-quote" search={{item:p.id}} className="mt-3 flex items-center justify-center rounded-md border border-brand px-5 py-3 font-semibold text-brand hover:bg-muted">Add to consolidated quotation</Link>
               <p className="mt-4 text-sm text-muted-foreground">{COMPANY.phones[0]} · {COMPANY.email}</p>
               <Link to="/contact" className="mt-2 inline-block text-sm font-semibold text-brand hover:underline">Contact Zentramed Health</Link>
             </div>
           </section>
         </div>}
+        {!removed && guide && <section className="mt-10 rounded-xl border border-border p-6 max-w-4xl"><h2 className="font-display text-2xl font-bold text-brand">Model reference and procurement checklist</h2><p className="mt-3 text-muted-foreground">{guide.modelNote}</p><ul className="mt-4 list-disc space-y-2 pl-5 text-sm">{guide.checklist.map(point=><li key={point}>{point}</li>)}</ul><p className="mt-4 text-sm"><a href={guide.source} target="_blank" rel="noopener noreferrer" className="font-semibold text-brand underline">{guide.reference}</a> · Reference documentation; confirm the supplied model and applicable local requirements with our team.</p></section>}
         {category && <Link to="/products/$slug" params={{ slug: category.slug }} className="mt-10 inline-block font-semibold text-brand hover:underline">Browse more {category.name}</Link>}
       </main>
       <SiteFooter />
