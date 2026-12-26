@@ -7,6 +7,7 @@ import { getCategory, COMPANY, CATEGORIES, formatKES, type Category } from "@/da
 import { ChevronRight, MessageCircle, Search as SearchIcon } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useLiveCategories } from "@/lib/live-catalogue";
+import { canonical, productSlug } from "@/lib/product-seo";
 
 export const Route = createFileRoute("/products/$slug")({
   validateSearch: (s: Record<string, unknown>): { q?: string } => ({
@@ -18,6 +19,7 @@ export const Route = createFileRoute("/products/$slug")({
     return { category };
   },
   head: ({ loaderData }) => ({
+    links: loaderData ? [canonical("/products/" + loaderData.category.slug)] : [],
     meta: loaderData
       ? [
           { title: `${loaderData.category.name} | Zentramed Health` },
@@ -136,7 +138,7 @@ function CategoryPage() {
                   <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                     {items.map((prod) => (
                       <div
-                        key={prod.name}
+                        key={prod.id ?? prod.name}
                         className="group flex flex-col overflow-hidden rounded-xl border border-border bg-background transition hover:-translate-y-1 hover:border-brand hover:shadow-[var(--shadow-card)]"
                       >
                         <div className={`relative aspect-[4/3] overflow-hidden ${prod.image ? "bg-white p-4" : "bg-muted"}`}>
@@ -158,9 +160,9 @@ function CategoryPage() {
                           </div>
                         </div>
                         <div className="flex flex-1 flex-col p-4">
-                          <div className="font-display text-base font-semibold text-foreground">
-                            {prod.name}
-                          </div>
+                          <h3 className="font-display text-base font-semibold text-foreground">
+                            {prod.id ? <Link to="/product/$productSlug" params={{productSlug: productSlug(prod.name, prod.id)}} className="hover:underline">{prod.name}</Link> : prod.name}
+                          </h3>
                           <div className="mt-1 text-xs text-muted-foreground">{category.name}</div>
                           <div className="mt-3 flex items-end justify-between gap-2">
                             <div>
@@ -177,6 +179,7 @@ function CategoryPage() {
                               </div>
                             )}
                           </div>
+                          {prod.id && <Link to="/product/$productSlug" params={{productSlug: productSlug(prod.name, prod.id)}} className="mt-3 text-sm font-semibold text-brand hover:underline">Product details</Link>}
                           <a
                             href={whatsappLink(`Hi Zentramed Health, please send me a quote for: ${prod.name}${prod.price > 0 ? ` (${formatKES(prod.price)})` : ""}.`)}
                             target="_blank"

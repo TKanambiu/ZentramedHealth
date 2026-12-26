@@ -1,3 +1,5 @@
+import { useLiveProducts } from "@/lib/live-catalogue";
+import { canonical, jsonLd, SITE_ORIGIN, PUBLIC_PRODUCTS } from "@/lib/product-seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
@@ -18,7 +20,8 @@ const SLIDES = HERO_SLIDES;
 
 export const Route = createFileRoute("/")({
   head: () => ({
-    links: [{ rel: "preload", as: "image", href: imageProps(HERO_SLIDES[0]?.img).src, imageSrcSet: imageProps(HERO_SLIDES[0]?.img).srcSet, imageSizes: "100vw", fetchPriority: "high" }],
+    scripts: [jsonLd({ "@context": "https://schema.org", "@type": "Organization", name: COMPANY.name, url: SITE_ORIGIN, logo: SITE_ORIGIN + "/logo-wide.png", telephone: COMPANY.phones[0], email: COMPANY.email })],
+    links: [canonical("/"), { rel: "preload", as: "image", href: imageProps(HERO_SLIDES[0]?.img).src, imageSrcSet: imageProps(HERO_SLIDES[0]?.img).srcSet, imageSizes: "100vw", fetchPriority: "high" }],
     meta: [
       { title: "Zentramed Health | Medical Equipment & Supplies in Nairobi, Kenya" },
       { name: "description", content: "Zentramed Health is a trusted Nairobi-based supplier of medical supplies, hospital equipment, laboratory diagnostics and humanitarian healthcare solutions across Africa." },
@@ -32,6 +35,8 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
+  const { data: liveProducts } = useLiveProducts();
+  const listedProducts = liveProducts?.length ?? PUBLIC_PRODUCTS.length;
   const [i, setI] = useState(0);
   const [loadedSlides, setLoadedSlides] = useState(() => new Set([0, 1]));
   const [svcPaused, setSvcPaused] = useState(false);
@@ -72,10 +77,10 @@ function HomePage() {
                   <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-accent/95 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-accent-foreground shadow-lg">
                     {s.eyebrow}
                   </div>
-                  <h1 className="font-display text-3xl font-bold leading-tight drop-shadow-lg md:text-5xl">
+                  <h2 className="font-display text-3xl font-bold leading-tight drop-shadow-lg md:text-5xl">
                     {s.title}{" "}
                     <span className="text-footer-accent md:text-accent">{s.accent}</span>
-                  </h1>
+                  </h2>
                   <p className="mt-3 max-w-lg text-sm text-brand-foreground drop-shadow md:text-base">{s.body}</p>
                   <div className="mt-6 flex flex-wrap gap-3">
                     <WhatsAppButton text={s.waText} />
@@ -106,7 +111,7 @@ function HomePage() {
       <section className="border-y border-border bg-background">
         <div className="mx-auto grid max-w-7xl grid-cols-2 divide-x divide-border md:grid-cols-4">
           {[
-            { value: 500, suffix: "+", label: "Products in catalogue" },
+            { value: listedProducts, suffix: "", label: "Products in catalogue" },
             { value: 9, suffix: "", label: "Specialised categories" },
             { value: 24, suffix: "/7", label: "WhatsApp response" },
             { value: 100, suffix: "%", label: "Certified sourcing" },
@@ -130,7 +135,7 @@ function HomePage() {
               <div className="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.28em] text-accent">
                 <span className="h-px w-10 bg-accent" /> What We Supply
               </div>
-              <h2 className="mt-3 font-display text-3xl font-bold text-brand md:text-4xl">Explore Our Categories</h2>
+              <h1 className="mt-3 font-display text-3xl font-bold text-brand md:text-4xl">Medical equipment and supplies in Kenya</h1>
             </div>
             <Link to="/products" className="text-sm font-semibold text-brand hover:text-accent">
               View all products →
@@ -245,7 +250,7 @@ function HomePage() {
             <dl className="mt-7 grid border-y border-border sm:grid-cols-2">
               {[
                 { t: "Quality Assured Sourcing", d: "ISO-certified suppliers only." },
-                { t: "Wide Product Range", d: "9 categories, 500+ SKUs." },
+                { t: "Wide Product Range", d: `${CATEGORIES.length} categories, ${listedProducts} listed products.` },
                 { t: "Reliable Delivery", d: "Nationwide, cold-chain ready." },
                 { t: "Customer-First Support", d: "Dedicated account managers." },
               ].map((v) => (
@@ -459,10 +464,11 @@ function PartnershipsSection() {
 }
 
 function WhyChooseUsSection() {
+  const { data: liveProducts } = useLiveProducts();
   const stats = [
     { value: 15, suffix: "+", label: "Years" },
     { value: 2500, suffix: "+", label: "Happy Clients" },
-    { value: 500, suffix: "+", label: "Products" },
+    { value: liveProducts?.length ?? PUBLIC_PRODUCTS.length, suffix: "", label: "Listed products" },
     { value: 5, suffix: "", label: "Countries" },
   ];
   return (

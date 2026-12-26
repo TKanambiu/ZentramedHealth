@@ -1,6 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
 import { CATEGORIES, type Category } from "@/data/catalogue";
+import { PUBLIC_PRODUCTS } from "@/lib/product-seo";
 
 export type DbProduct = {
   id: string;
@@ -27,7 +28,11 @@ export async function fetchDbProducts(): Promise<DbProduct[]> {
 
 /** Builds categories from saved products; falls back to the built-in list when nothing is saved yet. */
 export function buildCategories(rows: DbProduct[] | undefined): Category[] {
-  if (!rows || rows.length === 0) return CATEGORIES;
+  if (!rows) {
+    if (!PUBLIC_PRODUCTS.length) return CATEGORIES;
+    // Prerendered names and photos only: prices remain live, never cached in HTML.
+    rows = PUBLIC_PRODUCTS.map(r => ({ ...r, price: 0, reseller: null }));
+  }
   return CATEGORIES.map((c) => {
     const mine = rows.filter((r) => r.category_slug === c.slug);
     const names = [...new Set([...c.subcategories.map((s) => s.name), ...mine.map((r) => r.subcategory)])];
@@ -38,14 +43,18 @@ export function buildCategories(rows: DbProduct[] | undefined): Category[] {
           name,
           products: mine
             .filter((r) => r.subcategory === name)
-            .map((r) => ({ name: r.name, price: r.price, reseller: r.reseller ?? undefined, image: r.image_url ?? undefined })),
+            .map((r) => ({ id: r.id, name: r.name, price: r.price, reseller: r.reseller ?? undefined, image: r.image_url ?? undefined })),
         }))
         .filter((s) => s.products.length > 0),
     };
   });
 }
 
+export function useLiveProducts() {
+  return useQuery({ queryKey: productsQueryKey, queryFn: fetchDbProducts, staleTime: 60_000, retry: 1 });
+}
+
 export function useLiveCategories(): Category[] {
-  const { data } = useQuery({ queryKey: productsQueryKey, queryFn: fetchDbProducts, staleTime: 60_000, retry: 1 });
+  const { data } = useLiveProducts();
   return buildCategories(data);
 }

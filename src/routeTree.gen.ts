@@ -15,8 +15,10 @@ import { Route as AdminRouteImport } from './routes/admin'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FeaturedProductsRouteImport } from './routes/featured-products'
 import { Route as ServicesRouteImport } from './routes/services'
+import { Route as ProductProductSlugRouteImport } from './routes/product.$productSlug'
 import { Route as ProductsIndexRouteImport } from './routes/products.index'
 import { Route as ProductsSlugRouteImport } from './routes/products.$slug'
+import { Route as SuppliesTopicRouteImport } from './routes/supplies.$topic'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -48,6 +50,11 @@ const ServicesRoute = ServicesRouteImport.update({
   path: '/services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProductProductSlugRoute = ProductProductSlugRouteImport.update({
+  id: '/product/$productSlug',
+  path: '/product/$productSlug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProductsIndexRoute = ProductsIndexRouteImport.update({
   id: '/products/',
   path: '/products/',
@@ -58,6 +65,11 @@ const ProductsSlugRoute = ProductsSlugRouteImport.update({
   path: '/products/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SuppliesTopicRoute = SuppliesTopicRouteImport.update({
+  id: '/supplies/$topic',
+  path: '/supplies/$topic',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -66,7 +78,9 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/featured-products': typeof FeaturedProductsRoute
   '/services': typeof ServicesRoute
+  '/product/$productSlug': typeof ProductProductSlugRoute
   '/products/$slug': typeof ProductsSlugRoute
+  '/supplies/$topic': typeof SuppliesTopicRoute
   '/products/': typeof ProductsIndexRoute
 }
 export interface FileRoutesByTo {
@@ -76,7 +90,9 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/featured-products': typeof FeaturedProductsRoute
   '/services': typeof ServicesRoute
+  '/product/$productSlug': typeof ProductProductSlugRoute
   '/products/$slug': typeof ProductsSlugRoute
+  '/supplies/$topic': typeof SuppliesTopicRoute
   '/products': typeof ProductsIndexRoute
 }
 export interface FileRoutesById {
@@ -87,7 +103,9 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/featured-products': typeof FeaturedProductsRoute
   '/services': typeof ServicesRoute
+  '/product/$productSlug': typeof ProductProductSlugRoute
   '/products/$slug': typeof ProductsSlugRoute
+  '/supplies/$topic': typeof SuppliesTopicRoute
   '/products/': typeof ProductsIndexRoute
 }
 export interface FileRouteTypes {
@@ -99,7 +117,9 @@ export interface FileRouteTypes {
     | '/contact'
     | '/featured-products'
     | '/services'
+    | '/product/$productSlug'
     | '/products/$slug'
+    | '/supplies/$topic'
     | '/products/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -109,7 +129,9 @@ export interface FileRouteTypes {
     | '/contact'
     | '/featured-products'
     | '/services'
+    | '/product/$productSlug'
     | '/products/$slug'
+    | '/supplies/$topic'
     | '/products'
   id:
     | '__root__'
@@ -119,7 +141,9 @@ export interface FileRouteTypes {
     | '/contact'
     | '/featured-products'
     | '/services'
+    | '/product/$productSlug'
     | '/products/$slug'
+    | '/supplies/$topic'
     | '/products/'
   fileRoutesById: FileRoutesById
 }
@@ -130,7 +154,9 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   FeaturedProductsRoute: typeof FeaturedProductsRoute
   ServicesRoute: typeof ServicesRoute
+  ProductProductSlugRoute: typeof ProductProductSlugRoute
   ProductsSlugRoute: typeof ProductsSlugRoute
+  SuppliesTopicRoute: typeof SuppliesTopicRoute
   ProductsIndexRoute: typeof ProductsIndexRoute
 }
 
@@ -178,6 +204,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/product/$productSlug': {
+      id: '/product/$productSlug'
+      path: '/product/$productSlug'
+      fullPath: '/product/$productSlug'
+      preLoaderRoute: typeof ProductProductSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/products/': {
       id: '/products/'
       path: '/products'
@@ -192,6 +225,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProductsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/supplies/$topic': {
+      id: '/supplies/$topic'
+      path: '/supplies/$topic'
+      fullPath: '/supplies/$topic'
+      preLoaderRoute: typeof SuppliesTopicRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -202,7 +242,9 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   FeaturedProductsRoute: FeaturedProductsRoute,
   ServicesRoute: ServicesRoute,
+  ProductProductSlugRoute: ProductProductSlugRoute,
   ProductsSlugRoute: ProductsSlugRoute,
+  SuppliesTopicRoute: SuppliesTopicRoute,
   ProductsIndexRoute: ProductsIndexRoute,
 }
 export const routeTree = rootRouteImport

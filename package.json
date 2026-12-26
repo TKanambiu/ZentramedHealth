@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "vite build && node scripts/static-export.mjs",
+    "build": "node scripts/fetch-public-catalogue.mjs && vite build && node scripts/static-export.mjs && python3 scripts/test-static-seo.py",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",

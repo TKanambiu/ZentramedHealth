@@ -6,6 +6,7 @@ import {
   existsSync,
   mkdirSync,
   readdirSync,
+  readFileSync,
   renameSync,
   rmSync,
   writeFileSync,
@@ -43,11 +44,20 @@ if (existsSync("public")) {
 }
 
 if (!existsSync(join(staging, "index.html")) && existsSync(join(staging, "_shell.html"))) {
-  renameSync(join(staging, "_shell.html"), join(staging, "index.html"));
+  cpSync(join(staging, "_shell.html"), join(staging, "index.html"));
 }
 if (!existsSync(join(staging, "index.html"))) {
   throw new Error("Static export failed: no index.html was generated.");
 }
+if (!existsSync(join(staging, "_shell.html"))) {
+  throw new Error("Static export failed: SPA fallback shell missing.");
+}
+if (!existsSync(join(staging, "sitemap.xml"))) {
+  throw new Error("Static export failed: sitemap missing.");
+}
+// A deployment date is not a reliable per-product modification date.
+const sitemapPath = join(staging, "sitemap.xml");
+writeFileSync(sitemapPath, readFileSync(sitemapPath, "utf8").replace(/\s*<lastmod>[^<]*<\/lastmod>/g, ""));
 if (!existsSync(join(staging, "assets"))) {
   throw new Error("Static export failed: compiled assets/ directory is missing.");
 }
@@ -58,9 +68,15 @@ writeFileSync(
 DirectoryIndex index.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
+# Canonical extensionless public pages, including /products (a physical directory).
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^ index.html [L]
+RewriteRule ^ _shell.html [L]
 </IfModule>
 `,
 );

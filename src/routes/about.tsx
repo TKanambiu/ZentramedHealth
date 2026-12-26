@@ -1,3 +1,5 @@
+import { useLiveProducts } from "@/lib/live-catalogue";
+import { canonical, PUBLIC_PRODUCTS } from "@/lib/product-seo";
 import { OptimizedImage } from "@/components/optimized-image";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
@@ -8,7 +10,7 @@ import { ArrowUpRight } from "lucide-react";
 import { PARTNER_LOGOS } from "@/data/partner-logos";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({ meta: [
+  head: () => ({ links: [canonical("/about")], meta: [
     { title: "About Us | Zentramed Health Nairobi" },
     { name: "description", content: "Meet Zentramed Health, Nairobi's medical equipment and healthcare supply partner for hospitals, clinics, institutions and humanitarian programmes across Africa." },
     { property: "og:title", content: "About Zentramed Health | Our People, Purpose & Standards" },
@@ -27,12 +29,13 @@ const STANDARDS = [
 ];
 
 function AboutPage() {
+  const { data: liveProducts } = useLiveProducts();
   return <div className="about-content">
     <SiteHeader />
     <main>
       <CompanyPageCover image="/medical-grade-storage-facility.webp" imageAlt="Organised medical supplies in a healthcare storage facility" label="About us / Nairobi, Kenya" title="Zentramed Health" description="Better healthcare begins with dependable supply. Medical equipment, clinical essentials and humanitarian solutions for the people delivering care." />
       <div className="grid grid-cols-2 border-b border-border bg-secondary px-5 md:grid-cols-4 md:px-10 lg:px-12">
-        {[['500+', 'Products stocked'], ['9', 'Clinical categories'], ['Nairobi', 'Our home base'], ['Africa', 'Our healthcare focus']].map(([value, label]) => <div key={label} className="border-r border-border py-6 pl-4 first:pl-0 last:border-r-0 md:py-7"><p className="font-editorial text-2xl font-semibold text-brand md:text-3xl">{value}</p><p className="mt-1 text-xs text-muted-foreground">{label}</p></div>)}
+        {[[String(liveProducts?.length ?? PUBLIC_PRODUCTS.length), 'Listed products'], ['9', 'Clinical categories'], ['Nairobi', 'Our home base'], ['Africa', 'Our healthcare focus']].map(([value, label]) => <div key={label} className="border-r border-border py-6 pl-4 first:pl-0 last:border-r-0 md:py-7"><p className="font-editorial text-2xl font-semibold text-brand md:text-3xl">{value}</p><p className="mt-1 text-xs text-muted-foreground">{label}</p></div>)}
       </div>
       <section className="grid items-center gap-10 px-5 py-14 md:px-10 lg:grid-cols-2 lg:gap-16 lg:px-12 lg:py-20">
         <div>
