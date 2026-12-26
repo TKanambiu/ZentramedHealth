@@ -9,9 +9,8 @@ export function whatsappLink(text?: string) {
   return text ? `${base}&text=${encodeURIComponent(text)}` : base;
 }
 
-/** Opens WhatsApp in a new tab; falls back to same-tab if popups are blocked. */
+/** Navigate once to WhatsApp; a null noopener return does not indicate popup failure. */
 export function openWhatsApp(text?: string) {
   const url = whatsappLink(text);
-  const win = window.open(url, "_blank", "noopener,noreferrer");
-  if (!win) window.location.href = url;
+  window.location.assign(url);
 }
