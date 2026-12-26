@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "a4e6aeb2-369c-4aea-9440-29b63b7b1d64",
+    "name": "3 Ply Surgical Face Masks (Box of 50)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Masks & Respirators",
+    "image_url": "/3_Ply_Surgical_Face_Masks_Box_of_50.png",
+    "sort_order": 0
+  },
+  {
+    "id": "db0a9f02-3b28-4a26-9adc-cca939749608",
+    "name": "KN95 Mask With Valve",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Masks & Respirators",
+    "image_url": "/KN95_Mask_With_Valve.png",
+    "sort_order": 1
+  },
+  {
+    "id": "678b8602-022f-491e-8c14-6dc16c9a6bdf",
+    "name": "KN95 Mask Without Valve",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Masks & Respirators",
+    "image_url": "/KN95_Mask_Without_Valve.png",
+    "sort_order": 2
+  },
+  {
+    "id": "d56d8844-1311-4b8f-9772-56d090f37aa8",
+    "name": "3M N95 8210",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Masks & Respirators",
+    "image_url": "/3M_N95_8210.png",
+    "sort_order": 3
+  },
+  {
+    "id": "9800fa3f-0d14-4b26-a5ad-6cbe0807f8cf",
+    "name": "3M N95 1860",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Masks & Respirators",
+    "image_url": "/3M_N95_1860.png",
+    "sort_order": 4
+  },
+  {
+    "id": "fdbcbd26-2311-4346-a807-04f7402f3bf8",
+    "name": "Coverall with Shoe Cover",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": "/Coverall_with_Shoe_Cover.png",
+    "sort_order": 5
+  },
+  {
+    "id": "2ddd4730-0c89-48c4-b27a-d15a4396c6f0",
+    "name": "Disposable Apron",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": "/Disposable_Apron.png",
+    "sort_order": 6
+  },
+  {
+    "id": "5793318e-076e-4cf1-8d7a-5af07db60eb0",
+    "name": "Beard Cover (Pack of 100)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": "/Beard_Cover_Pack_of_100.png",
+    "sort_order": 7
+  },
+  {
+    "id": "2791f480-c43f-4948-9ab9-f60528b42089",
+    "name": "Hairnet / Head Cap",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": "/Hairnet_Head_Cap.png",
+    "sort_order": 8
+  },
+  {
+    "id": "ba5f90a4-f23b-430c-a8a0-a1f9c65ec864",
+    "name": "Face Shield",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": "/Face_Shield.png",
+    "sort_order": 9
+  },
+  {
+    "id": "7ef4b229-be89-4969-97db-1a4cc400f7a7",
+    "name": "Safety Goggles",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": "/Safety_Goggles.png",
+    "sort_order": 10
+  },
+  {
+    "id": "705779d8-ff06-4e7e-bdc1-8a35573649bc",
+    "name": "Latex Powdered Gloves",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/Latex_Powdered_Gloves.png",
+    "sort_order": 11
+  },
+  {
+    "id": "dcb7253a-0f7a-41ee-9411-43ebb3a15d40",
+    "name": "Latex Powder Free Gloves",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/Latex_Powder_Free_Gloves.png",
+    "sort_order": 12
+  },
+  {
+    "id": "78202c28-f10e-473a-96c5-04a130274ac7",
+    "name": "Nitrile Gloves",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/Nitrile_Gloves.png",
+    "sort_order": 13
+  },
+  {
+    "id": "c52c08ca-6d7a-40ef-8f10-6d839aec6a05",
+    "name": "Nitrile Examination Gloves",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/BLUE Nitrile-1 EXAMINATION.jpg",
+    "sort_order": 14
+  },
+  {
+    "id": "a0bc47e5-311a-469c-ac4f-ec837f26ea09",
+    "name": "Sterile Gloves",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/Sterile_Gloves.png",
+    "sort_order": 15
+  },
+  {
+    "id": "efd833d9-6ace-4000-b6f0-5b232c2237da",
+    "name": "Medical Gumboots",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/Medical_Gumboots.png",
+    "sort_order": 16
+  },
+  {
+    "id": "ff1517dd-3e39-41f5-9407-5f350978c49b",
+    "name": "Safety Boots",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/Safety_Boots.png",
+    "sort_order": 17
+  },
+  {
+    "id": "f72bc961-8136-497a-8fe3-bafcfb6c901e",
+    "name": "Medical Crocs / Clogs",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/Medical_Crocs_Clogs.png",
+    "sort_order": 18
+  },
+  {
+    "id": "7c1501aa-459f-4d71-ab85-3f2cf3f6666e",
+    "name": "Nurse Watch",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/Nurse_Watch.png",
+    "sort_order": 19
+  },
+  {
+    "id": "f50af491-3529-43db-af06-064980006f7e",
+    "name": "Gauze Roll 1500gms",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Dressings",
+    "image_url": "/Gauze_Roll_1500gms.png",
+    "sort_order": 20
+  },
+  {
+    "id": "82cf7ea9-2ddc-4696-90e2-c12ece747ea6",
+    "name": "Absorbent Gauze (750 g)",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Dressings",
+    "image_url": "/ABSORBETN GAUZE (750G).jpg",
+    "sort_order": 21
+  },
+  {
+    "id": "04391139-76f6-4bf2-954a-cc9858e0aaef",
+    "name": "Cotton Wool (400 g)",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Dressings",
+    "image_url": "/Cotton-WooL 400 G.png",
+    "sort_order": 22
+  },
+  {
+    "id": "70d6e12c-dc01-4d70-8bd9-dca3f719c6dc",
+    "name": "Branula (Pink) IV Cannula",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Consumables & Disposables",
+    "image_url": "/iv-cannula-branula.png",
+    "sort_order": 23
+  },
+  {
+    "id": "15fcd63d-1950-45a6-9803-a485acc28e75",
+    "name": "Blood Giving Set",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Consumables & Disposables",
+    "image_url": "/BLOOD GIVING SET.jpg",
+    "sort_order": 24
+  },
+  {
+    "id": "6b236fc2-f7e1-4c10-a93c-58fe6d9a1196",
+    "name": "5 mL Disposable Syringe",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Consumables & Disposables",
+    "image_url": "/5ML DISPOSABLE SYRINGE.jpg",
+    "sort_order": 25
+  },
+  {
+    "id": "42a37551-a4f6-4421-9220-a85d83e4f923",
+    "name": "Surgical Spirit (5 Liters)",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Consumables & Disposables",
+    "image_url": "/Surgical-Spirit-70-5L-front-view-1-scaled.jpg",
+    "sort_order": 26
+  },
+  {
+    "id": "62687946-92ab-429d-bc26-075c36a0a513",
+    "name": "KY Lubricating Jelly",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Consumables & Disposables",
+    "image_url": "/KY-JELLY-.jpg",
+    "sort_order": 27
+  },
+  {
+    "id": "ae92a886-fb28-41e7-b91f-590a996d79bd",
+    "name": "Gypsona POP 4\"",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Gypsona POP Bandages",
+    "image_url": "/Gypsona_POP_4in.png",
+    "sort_order": 28
+  },
+  {
+    "id": "ce35d83e-3813-41ac-8d3e-d7fa747464ab",
+    "name": "Gypsona POP 6\"",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Gypsona POP Bandages",
+    "image_url": "/Gypsona_POP_6in.png",
+    "sort_order": 29
+  },
+  {
+    "id": "67d7fa0a-ecb1-4897-adbc-18a9c8b3f88d",
+    "name": "Gypsona POP 8\"",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Gypsona POP Bandages",
+    "image_url": "/Gypsona_POP_8in.png",
+    "sort_order": 30
+  },
+  {
+    "id": "4e0c87a7-600b-4ba7-91eb-a9e9f683049d",
+    "name": "Orthopedic Padding 6\"",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Orthopedic Support",
+    "image_url": "/Orthopedic_Padding_6in.png",
+    "sort_order": 31
+  },
+  {
+    "id": "f73601e0-3d58-44b0-afd4-083a5bbb5436",
+    "name": "Orthopedic Padding 8\"",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Orthopedic Support",
+    "image_url": "/Orthopedic_Padding_8in.png",
+    "sort_order": 32
+  },
+  {
+    "id": "cee32a76-320b-419a-ac00-9e85f81b83bc",
+    "name": "Plaster Cutter",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Orthopedic Support",
+    "image_url": "/Plaster_Cutter.png",
+    "sort_order": 33
+  },
+  {
+    "id": "0a63651e-41f3-4ef5-98b2-a645da1488ca",
+    "name": "Tourniquet",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Orthopedic Support",
+    "image_url": "/Tourniquet.png",
+    "sort_order": 34
+  },
+  {
+    "id": "ebee9edf-4c34-4505-a7e4-fe1e392ff675",
+    "name": "Microscope X701",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Core Lab Equipment",
+    "image_url": "/Microscope_X701.png",
+    "sort_order": 35
+  },
+  {
+    "id": "d3c27a74-0f06-4cbd-9445-c56210923f4c",
+    "name": "Olympus Microscope CX23",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Core Lab Equipment",
+    "image_url": "/Olympus_Microscope_CX23.png",
+    "sort_order": 36
+  },
+  {
+    "id": "81caaf24-ca3a-416f-8aa6-45b112b5117a",
+    "name": "Lab Incubator",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Core Lab Equipment",
+    "image_url": "/Lab_Incubator.png",
+    "sort_order": 37
+  },
+  {
+    "id": "1ecdc572-efa9-484e-8331-5f9d78e9f782",
+    "name": "Electronic Lab Centrifuge 4000RPM",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Core Lab Equipment",
+    "image_url": "/Electronic_Lab_Centrifuge_4000RPM.png",
+    "sort_order": 38
+  },
+  {
+    "id": "2e2c2ed3-d795-4825-b5ad-d5cb112d53f7",
+    "name": "Hematology Analyzer DH31 with Reagents",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Core Lab Equipment",
+    "image_url": "/Hematology_Analyzer_DH31_with_Reagents.png",
+    "sort_order": 39
+  },
+  {
+    "id": "b9badc40-565e-4adc-9fb4-7a2ab1d10683",
+    "name": "Hemocue 301 Machine",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Diagnostics & Screening",
+    "image_url": "/Hemocue_301_Machine.png",
+    "sort_order": 40
+  },
+  {
+    "id": "d1a71f7c-11ab-454e-b397-8e03c1c2de4b",
+    "name": "Hemocue Microcuvettes",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Diagnostics & Screening",
+    "image_url": "/Hemocue_Microcuvettes.png",
+    "sort_order": 41
+  },
+  {
+    "id": "0054ffe7-c024-433f-b283-23d7290bcb44",
+    "name": "Diagnostic Kit",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Diagnostics & Screening",
+    "image_url": "/Diagnostic_Kit.png",
+    "sort_order": 42
+  },
+  {
+    "id": "3a3d13e0-cc1e-4cad-a5a2-483280d67960",
+    "name": "Vein Finder",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Diagnostics & Screening",
+    "image_url": "/Vein_Finder.png",
+    "sort_order": 43
+  },
+  {
+    "id": "5904448d-f077-4062-b052-b4ffd2eafdb0",
+    "name": "MUAC Tape",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Diagnostics & Screening",
+    "image_url": "/MUAC_Tape.png",
+    "sort_order": 44
+  },
+  {
+    "id": "5312c304-01e7-4a69-8681-b43d3d2372c9",
+    "name": "pH Meter (Pen Type)",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Monitoring & Consumables",
+    "image_url": "/pH_Meter_Pen_Type.png",
+    "sort_order": 45
+  },
+  {
+    "id": "2581cf6b-8c24-4991-83b9-ac368b0a4605",
+    "name": "Fridge Thermometer",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Monitoring & Consumables",
+    "image_url": "/Fridge_Thermometer.png",
+    "sort_order": 46
+  },
+  {
+    "id": "e163feee-b389-46ee-8b4a-b8e2afcdd6b9",
+    "name": "Temperature Hygrometer",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Monitoring & Consumables",
+    "image_url": "/Temperature_Hygrometer.png",
+    "sort_order": 47
+  },
+  {
+    "id": "a3b2df91-3181-4382-92b3-92024caa1e9e",
+    "name": "Vacutainer Tubes (Red / Yellow / Purple)",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Monitoring & Consumables",
+    "image_url": "/Vacutainer_Tubes_Red_Yellow_Purple.png",
+    "sort_order": 48
+  },
+  {
+    "id": "aa308e9b-e044-4fea-b1c1-70b5d37509fa",
+    "name": "Stool Container",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Monitoring & Consumables",
+    "image_url": "/Stool_Container.png",
+    "sort_order": 49
+  },
+  {
+    "id": "4b3db88b-534e-45e6-970b-7636adc79803",
+    "name": "Generic BP Machine",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Blood Pressure",
+    "image_url": "/Generic_BP_Machine.png",
+    "sort_order": 50
+  },
+  {
+    "id": "6811f2b9-e9b0-4a2b-85bf-979581219ae5",
+    "name": "Omron M1 BP Machine",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Blood Pressure",
+    "image_url": "/Omron_M1_BP_Machine.png",
+    "sort_order": 51
+  },
+  {
+    "id": "2a1598fd-22b7-4310-94de-9f194001eaab",
+    "name": "Omron M2 BP Machine",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Blood Pressure",
+    "image_url": "/Omron_M2_BP_Machine.png",
+    "sort_order": 52
+  },
+  {
+    "id": "2316ffec-0765-49d6-9b34-a0c82cccda47",
+    "name": "Yuwell Rechargeable BP Machine",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Blood Pressure",
+    "image_url": "/Yuwell_Rechargeable_BP_Machine.png",
+    "sort_order": 53
+  },
+  {
+    "id": "fed40183-f144-4e67-8f6c-e343fb5bca45",
+    "name": "Cordless Tunnel BP Machine",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Blood Pressure",
+    "image_url": "/Cordless_Tunnel_BP_Machine.png",
+    "sort_order": 54
+  },
+  {
+    "id": "2ad70154-1ccc-4c54-a939-c849ddd1acd9",
+    "name": "Extra Large BP Cuff",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Blood Pressure",
+    "image_url": "/Extra_Large_BP_Cuff.png",
+    "sort_order": 55
+  },
+  {
+    "id": "9bb43f7c-d45b-465d-b33f-b9dc9d3edd27",
+    "name": "Infrared Thermometer",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Vitals & Screening",
+    "image_url": "/Infrared_Thermometer.png",
+    "sort_order": 56
+  },
+  {
+    "id": "eeee824d-ebe5-44e1-8ad7-71a603e23c9d",
+    "name": "Digital Thermometer",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Vitals & Screening",
+    "image_url": "/Digital_Thermometer.png",
+    "sort_order": 57
+  },
+  {
+    "id": "c32eb13e-c659-4d56-b250-3001c0d2c2a0",
+    "name": "Handheld Oximeter",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Vitals & Screening",
+    "image_url": "/Handheld_Oximeter.png",
+    "sort_order": 58
+  },
+  {
+    "id": "41024930-7024-4b53-8037-38011e65337f",
+    "name": "Baby Finger Oximeter",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Vitals & Screening",
+    "image_url": "/Baby_Finger_Oximeter.png",
+    "sort_order": 59
+  },
+  {
+    "id": "c1c51dcc-5646-42c3-9c00-6fcb5d96b73d",
+    "name": "On Call Glucometer",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Vitals & Screening",
+    "image_url": "/On_Call_Glucometer.png",
+    "sort_order": 60
+  },
+  {
+    "id": "d2e2ecae-7703-4405-99bf-ec047f00c428",
+    "name": "On Call Strips",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Vitals & Screening",
+    "image_url": "/On_Call_Strips.png",
+    "sort_order": 61
+  },
+  {
+    "id": "efcc56b2-b25b-40b2-9395-02b599323a4e",
+    "name": "Freestyle Libre 2 CGM",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Continuous Care",
+    "image_url": "/Freestyle_Libre_2_CGM.png",
+    "sort_order": 62
+  },
+  {
+    "id": "f77c82a5-07f3-42dc-b6ff-2b9140f27355",
+    "name": "Sibionic Continuous Glucose Monitor",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Continuous Care",
+    "image_url": "/Sibionic_Continuous_Glucose_Monitor.png",
+    "sort_order": 63
+  },
+  {
+    "id": "42e25ea9-1922-4697-b78f-1e3cf22f3b7f",
+    "name": "Adult Diapers",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Continuous Care",
+    "image_url": "/Adult_Diapers.png",
+    "sort_order": 64
+  },
+  {
+    "id": "4f860739-c58b-4050-b0bd-8a799be1bcdf",
+    "name": "Pill Organizer",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Continuous Care",
+    "image_url": "/Pill_Organizer.png",
+    "sort_order": 65
+  },
+  {
+    "id": "44091444-b79e-4edf-b419-bdb22bbf6cec",
+    "name": "Digital Height & Weight Scale",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Continuous Care",
+    "image_url": "/Digital_Height_Weight_Scale.png",
+    "sort_order": 66
+  },
+  {
+    "id": "8f5cbbc5-7618-43a7-b243-1cc54d930e6a",
+    "name": "Nebulizer Compressor",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Respiratory Care",
+    "image_url": "/Nebulizer_Compressor.png",
+    "sort_order": 67
+  },
+  {
+    "id": "f718a670-c76c-4966-98ae-13e266fe8a3e",
+    "name": "Oxygen Mask",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Respiratory Care",
+    "image_url": "/Oxygen_Mask.png",
+    "sort_order": 68
+  },
+  {
+    "id": "6f031452-9445-4eb4-bc29-3ff8bb3fc167",
+    "name": "Humidifier Bottle",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Respiratory Care",
+    "image_url": "/Humidifier_Bottle.png",
+    "sort_order": 69
+  },
+  {
+    "id": "ab058e12-f21d-4b0c-a97e-22babf12c362",
+    "name": "Oxygen Regulator",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Respiratory Care",
+    "image_url": "/Oxygen_Regulator.png",
+    "sort_order": 70
+  },
+  {
+    "id": "d70b568a-c69e-46b8-b057-735d6e106aff",
+    "name": "3 Ball Incentive Spirometer",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Respiratory Care",
+    "image_url": "/3_Ball_Incentive_Spirometer.png",
+    "sort_order": 71
+  },
+  {
+    "id": "fdb53783-1cbb-4374-9f4d-034ff7e578c4",
+    "name": "Ambu Bag",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Respiratory Care",
+    "image_url": "/Ambu_Bag.png",
+    "sort_order": 72
+  },
+  {
+    "id": "f9b2ed94-ee20-475f-add8-449ec5e6ecc1",
+    "name": "5L Portable Oxygen Concentrator",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Oxygen Concentrators",
+    "image_url": "/5L_Portable_Oxygen_Concentrator.png",
+    "sort_order": 73
+  },
+  {
+    "id": "6671ce1e-08a2-4c40-8e9b-cd3de6429137",
+    "name": "7L Portable Oxygen Concentrator",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Oxygen Concentrators",
+    "image_url": "/7L_Portable_Oxygen_Concentrator.png",
+    "sort_order": 74
+  },
+  {
+    "id": "fe9e05b1-7c08-4b7b-b023-b0ac33807439",
+    "name": "10L Bedside Oxygen Concentrator",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Oxygen Concentrators",
+    "image_url": "/10L_Bedside_Oxygen_Concentrator.png",
+    "sort_order": 75
+  },
+  {
+    "id": "5433888a-227d-4b96-9f17-6f4f28c6bed8",
+    "name": "Oxygen Cylinder 1.36m³",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Oxygen Cylinders",
+    "image_url": "/Oxygen_Cylinder_1.36m3.png",
+    "sort_order": 76
+  },
+  {
+    "id": "a53e6e00-b4df-4425-82a8-42d8ed1c7a95",
+    "name": "Oxygen Cylinder 3.4m³",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Oxygen Cylinders",
+    "image_url": "/Oxygen_Cylinder_3.4m3.png",
+    "sort_order": 77
+  },
+  {
+    "id": "9d9e1a7d-aa24-437a-83a1-636fa595edcf",
+    "name": "Oxygen Cylinder 7.0m³",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Oxygen Cylinders",
+    "image_url": "/Oxygen_Cylinder_7.0m3.png",
+    "sort_order": 78
+  },
+  {
+    "id": "d7b0e578-9131-4537-af2a-92047ce90488",
+    "name": "Oxygen Cylinder 8.5m³",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Oxygen Cylinders",
+    "image_url": "/Oxygen_Cylinder_8.5m3.png",
+    "sort_order": 79
+  },
+  {
+    "id": "f78e9357-b51e-4ed5-ab53-42067d63dad1",
+    "name": "Fetal Doppler",
+    "category_slug": "neonatal-maternity",
+    "subcategory": "Neonatal Equipment",
+    "image_url": "/Fetal_Doppler.png",
+    "sort_order": 80
+  },
+  {
+    "id": "25a08f0f-07ac-429b-ba9c-69463e46c452",
+    "name": "Digital Baby Scale",
+    "category_slug": "neonatal-maternity",
+    "subcategory": "Neonatal Equipment",
+    "image_url": "/Digital_Baby_Scale.png",
+    "sort_order": 81
+  },
+  {
+    "id": "aa8f4470-de50-4dc6-b1be-adaa6506d37b",
+    "name": "Baby Warmer with Phototherapy",
+    "category_slug": "neonatal-maternity",
+    "subcategory": "Neonatal Equipment",
+    "image_url": "/Baby_Warmer_with_Phototherapy.png",
+    "sort_order": 82
+  },
+  {
+    "id": "45e63ee9-ea17-4d45-94ee-b32670b4812b",
+    "name": "Baby Incubator",
+    "category_slug": "neonatal-maternity",
+    "subcategory": "Neonatal Equipment",
+    "image_url": "/Baby_Incubator.png",
+    "sort_order": 83
+  },
+  {
+    "id": "56f27bdb-eb21-4243-92b4-b6716a350119",
+    "name": "2 Crank ABS Hospital Bed",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Beds & Bedside",
+    "image_url": "/2_Crank_ABS_Hospital_Bed.png",
+    "sort_order": 84
+  },
+  {
+    "id": "b89c7949-c614-4f83-b885-99b8a416367b",
+    "name": "Bedside Cabinet",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Beds & Bedside",
+    "image_url": "/Bedside_Cabinet.png",
+    "sort_order": 85
+  },
+  {
+    "id": "bb22ffec-61ce-4d61-b135-36ef30631dc6",
+    "name": "Ripple Mattress",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Beds & Bedside",
+    "image_url": "/Ripple_Mattress.png",
+    "sort_order": 86
+  },
+  {
+    "id": "0ad73de5-e16a-421f-b455-261c3a3894b3",
+    "name": "Emergency Trolley / Crash Cart",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Trolleys",
+    "image_url": "/Emergency_Trolley_Crash_Cart.png",
+    "sort_order": 87
+  },
+  {
+    "id": "8b151c2f-cbf4-4244-9b1f-928dd3bd8be1",
+    "name": "Medicine Trolley",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Trolleys",
+    "image_url": "/Medicine_Trolley.png",
+    "sort_order": 88
+  },
+  {
+    "id": "e181ff41-32fc-430b-b925-0d535f0d8b88",
+    "name": "3 Shelf Medicine Trolley",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Trolleys",
+    "image_url": "/3_Shelf_Medicine_Trolley.png",
+    "sort_order": 89
+  },
+  {
+    "id": "2018eea9-598e-41a4-945d-107dc9de3bdc",
+    "name": "3 Fold Ward Screen",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Ward Support",
+    "image_url": "/3_Fold_Ward_Screen.png",
+    "sort_order": 90
+  },
+  {
+    "id": "2dbdd619-c779-4022-bc35-080d94bc566b",
+    "name": "4 Fold Ward Screen",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Ward Support",
+    "image_url": "/4_Fold_Ward_Screen.png",
+    "sort_order": 91
+  },
+  {
+    "id": "c136b121-e3f7-4b43-94cd-5ea438613a2e",
+    "name": "LED Adjustable Examination Lamp",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Ward Support",
+    "image_url": "/LED_Adjustable_Examination_Lamp.png",
+    "sort_order": 92
+  },
+  {
+    "id": "31b220bd-a583-4b90-a306-a270b58a103d",
+    "name": "Sanitary Bin",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Ward Support",
+    "image_url": "/Sanitary_Bin.png",
+    "sort_order": 93
+  },
+  {
+    "id": "df274e18-40ab-4cc1-87b4-b148f5e4ed95",
+    "name": "Diathermy Machine 400W",
+    "category_slug": "theater-emergency",
+    "subcategory": "Surgical Theatre",
+    "image_url": "/Diathermy_Machine_400W.png",
+    "sort_order": 94
+  },
+  {
+    "id": "77b682ce-d59e-45cd-a29b-17f6a9e1155a",
+    "name": "Multi-use Biohazard Spill Kit",
+    "category_slug": "theater-emergency",
+    "subcategory": "Emergency & Biohazard",
+    "image_url": "/Multi_use_Biohazard_Spill_Kit.png",
+    "sort_order": 95
+  },
+  {
+    "id": "7a599428-42d0-4e96-89c3-d5430c183ffb",
+    "name": "First Aid Box",
+    "category_slug": "theater-emergency",
+    "subcategory": "Emergency & Biohazard",
+    "image_url": "/First_Aid_Box.png",
+    "sort_order": 96
+  },
+  {
+    "id": "931a0178-e069-4b00-a407-e4a8b76c773a",
+    "name": "White Body Bag 220x90",
+    "category_slug": "theater-emergency",
+    "subcategory": "Emergency & Biohazard",
+    "image_url": "/White_Body_Bag_220x90.png",
+    "sort_order": 97
+  },
+  {
+    "id": "6a8dd2b0-0c09-4315-aa7b-a5af131759e6",
+    "name": "Fogging Machine",
+    "category_slug": "theater-emergency",
+    "subcategory": "Emergency & Biohazard",
+    "image_url": "/Fogging_Machine.png",
+    "sort_order": 98
+  },
+  {
+    "id": "6069761f-1a69-4ef3-a83c-d2e25134e8ce",
+    "name": "DP-20 Mindray Ultrasound",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Ultrasound Systems",
+    "image_url": "/DP_20_Mindray_Ultrasound.png",
+    "sort_order": 99
+  },
+  {
+    "id": "7239f3ec-72b4-4153-ae1c-2b57aaf4bc76",
+    "name": "VINNO A3 Color Doppler Ultrasound",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Ultrasound Systems",
+    "image_url": "/VINNO_A3_Color_Doppler_Ultrasound.png",
+    "sort_order": 100
+  },
+  {
+    "id": "20df812d-5ccf-4cb3-9afa-77e48409bd1c",
+    "name": "Ultrasound Gel",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Imaging Accessories",
+    "image_url": "/Ultrasound_Gel.png",
+    "sort_order": 101
+  },
+  {
+    "id": "add57552-be08-404d-bc36-5c63c6f71852",
+    "name": "Single X-Ray Viewer",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Imaging Accessories",
+    "image_url": "/Single_X_Ray_Viewer.png",
+    "sort_order": 102
+  },
+  {
+    "id": "dd693196-e12d-4aed-8b26-bdcc50eacd24",
+    "name": "UPP-110HG X-Ray Thermal Paper",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Imaging Accessories",
+    "image_url": "/UPP_110HG_X_Ray_Thermal_Paper.png",
+    "sort_order": 103
+  },
+  {
+    "id": "71f57d4b-af56-4b7a-8f2d-1c3945e86aa7",
+    "name": "Omnipaque Contrast Medium",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Imaging Accessories",
+    "image_url": "/Omnipaque_Contrast_Medium.png",
+    "sort_order": 104
+  },
+  {
+    "id": "0851acae-2653-47fb-b992-318c83550b4e",
+    "name": "FreeStyle Libre 3 Plus Sensor",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Continuous Care",
+    "image_url": null,
+    "sort_order": 191360788
+  },
+  {
+    "id": "7ffa5fb1-7250-4b78-84fe-5a320d23db56",
+    "name": "Reflective Safety Vest (Each)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": "/catalogue-reflective-safety-vest.webp",
+    "sort_order": 191360789
+  },
+  {
+    "id": "d4c0f7eb-609c-4afc-9b92-00ffc9c40ce3",
+    "name": "White Disposable Lab Coat (Each)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": "/catalogue-disposable-lab-coat.webp",
+    "sort_order": 191360790
+  },
+  {
+    "id": "42f8ee80-a003-49b3-8582-4504c9558f8c",
+    "name": "Raincard Disposable Hooded Poncho (Each)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": "/catalogue-raincard-poncho.webp",
+    "sort_order": 191360791
+  },
+  {
+    "id": "3d905d05-1409-4896-ac8b-1ca0fe6b7623",
+    "name": "Dark Blue Hooded PVC Raincoat",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": "/catalogue-hooded-pvc-raincoat.webp",
+    "sort_order": 191360792
+  },
+  {
+    "id": "df092445-6b13-4eeb-af29-29c359d11c26",
+    "name": "White Non-Woven Coverall",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": null,
+    "sort_order": 191360793
+  },
+  {
+    "id": "03815dd8-1868-4a16-a31e-2a195e645614",
+    "name": "Tyvek 800J Protective Coverall",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": null,
+    "sort_order": 191360794
+  },
+  {
+    "id": "4ed62563-dd75-4ce8-9032-3ad517fb3fa5",
+    "name": "Heavy-Duty Disposable Apron (Pack of 100)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": null,
+    "sort_order": 191360795
+  },
+  {
+    "id": "4eb6a8c0-e977-4dbb-83e3-d43e9fc48927",
+    "name": "Disposable Medical Drapes",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": null,
+    "sort_order": 191360796
+  },
+  {
+    "id": "ec948f76-219a-4051-b93c-45c0050dbcdf",
+    "name": "Reinforced Surgical Gown Pack",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": null,
+    "sort_order": 191360797
+  },
+  {
+    "id": "54021a90-8f8a-4fff-9aa6-a905a6a5215a",
+    "name": "PPE Preparedness Kit",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": null,
+    "sort_order": 191360798
+  },
+  {
+    "id": "bc045c82-ac05-424d-aea3-dbf7420f638e",
+    "name": "Construction PPE Kits",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": null,
+    "sort_order": 191360799
+  },
+  {
+    "id": "37cd0fb9-484c-4c13-b873-ac1db1c0c4aa",
+    "name": "3M Protective Ear Muffs",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Protective Wear",
+    "image_url": null,
+    "sort_order": 191360800
+  },
+  {
+    "id": "1a0108d0-3e1f-4ad4-ab75-4fc7ee89855f",
+    "name": "Vaultex S2 Safety Shoes (Pair)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/catalogue-vaultex-s2-shoes.webp",
+    "sort_order": 191360801
+  },
+  {
+    "id": "ad53b0a0-da06-42b5-8ea6-ecc581d2a0a3",
+    "name": "Blue Disposable Shoe Covers (Pack of 100)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/catalogue-blue-disposable-shoe-covers.webp",
+    "sort_order": 191360802
+  },
+  {
+    "id": "5f1eb4ae-2384-4700-953a-0bc5393bb866",
+    "name": "Red KNICKER Gauntlet Work Gloves (Pair)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/catalogue-red-knicker-gauntlets.webp",
+    "sort_order": 191360803
+  },
+  {
+    "id": "d0bc0968-6a04-4593-9681-3b8b33cc8546",
+    "name": "Red PVC Work Gloves (Pair)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": "/catalogue-red-pvc-work-gloves.webp",
+    "sort_order": 191360804
+  },
+  {
+    "id": "96c461f5-1f24-4ad1-9249-4256c045ec8b",
+    "name": "Antarc Powdered Latex Examination Gloves M (100)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": null,
+    "sort_order": 191360805
+  },
+  {
+    "id": "b8768fd8-6383-41fe-854e-1b6184758ccf",
+    "name": "Antarc Powdered Latex Examination Gloves L (100)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": null,
+    "sort_order": 191360806
+  },
+  {
+    "id": "65f5343e-f3cf-4c37-a6c9-8dc35880b9fb",
+    "name": "Disposable Plastic Gloves",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": null,
+    "sort_order": 191360807
+  },
+  {
+    "id": "44c4365a-f30f-4aaf-9af3-a65ce91a09fd",
+    "name": "Disposable Nitrile Blend Gloves",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": null,
+    "sort_order": 191360808
+  },
+  {
+    "id": "41dc1b10-228e-46f9-9205-0e412aabdd90",
+    "name": "Heavy-Duty Industrial Nitrile Gloves",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Gloves & Footwear",
+    "image_url": null,
+    "sort_order": 191360809
+  },
+  {
+    "id": "5a31bcf3-c3ae-40a6-bebf-9d9d8d2e9ee3",
+    "name": "3M 8511 N95 Respirator",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Masks & Respirators",
+    "image_url": null,
+    "sort_order": 191360810
+  },
+  {
+    "id": "faddebd9-9ea0-4972-9cd6-da4952a5da5f",
+    "name": "3M 8822 Valved Respirator",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Masks & Respirators",
+    "image_url": null,
+    "sort_order": 191360811
+  },
+  {
+    "id": "7bd2822f-4036-4677-a23e-d475beab8584",
+    "name": "3M 8210 N95 Respirators (Box of 20)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Masks & Respirators",
+    "image_url": null,
+    "sort_order": 191360812
+  },
+  {
+    "id": "abb51aca-8253-476d-97b3-da361d73000e",
+    "name": "3M 1860 N95 Respirators (Box of 20)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Masks & Respirators",
+    "image_url": null,
+    "sort_order": 191360813
+  },
+  {
+    "id": "4ad69466-c776-4674-962c-2af8aed5af0b",
+    "name": "N95 Masks (Pack of 10)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Masks & Respirators",
+    "image_url": null,
+    "sort_order": 191360814
+  },
+  {
+    "id": "0a179888-52d1-41ae-a4e0-8e82927e8a28",
+    "name": "N95 Mask (Single)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Masks & Respirators",
+    "image_url": null,
+    "sort_order": 191360815
+  },
+  {
+    "id": "946150df-aa49-49f0-a4af-0894553de4dd",
+    "name": "Black 3-Ply Surgical Face Masks (Box of 50)",
+    "category_slug": "ppe-protective-wear",
+    "subcategory": "Masks & Respirators",
+    "image_url": null,
+    "sort_order": 191360816
+  },
+  {
+    "id": "68642db4-a4c1-452a-9b31-cee1ef173be2",
+    "name": "Pino Tex Underpads 60 × 90 cm (Pack of 30)",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Homecare & Hygiene",
+    "image_url": "/catalogue-pino-tex-underpads.webp",
+    "sort_order": 191360817
+  },
+  {
+    "id": "78d5bf38-c1e0-4b66-91a7-a824748b63c7",
+    "name": "S.Health 280 mm Sanitary Pads (Minimum 10 Cartons)",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Homecare & Hygiene",
+    "image_url": "/catalogue-shealth-sanitary-pads.webp",
+    "sort_order": 191360818
+  },
+  {
+    "id": "47d9dd29-ab3a-4970-bf65-f28c3de87aad",
+    "name": "Pill Crusher",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Homecare & Hygiene",
+    "image_url": null,
+    "sort_order": 191360819
+  },
+  {
+    "id": "63966e61-422d-422b-a298-ea7285dfe8e4",
+    "name": "Animal-Themed Mouth Patches (Pack of 30)",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Homecare & Hygiene",
+    "image_url": null,
+    "sort_order": 191360820
+  },
+  {
+    "id": "d6ce3629-031a-4c89-a3de-b9c376e14d7e",
+    "name": "Electronic Muscle Stimulator",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Homecare & Hygiene",
+    "image_url": null,
+    "sort_order": 191360821
+  },
+  {
+    "id": "c6027640-9421-42c8-b691-893404c1c558",
+    "name": "Laser Therapy Device",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Homecare & Hygiene",
+    "image_url": null,
+    "sort_order": 191360822
+  },
+  {
+    "id": "f4de8153-95f8-4ac9-aa81-564696bbfa29",
+    "name": "Manual Wheelchair",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Mobility Aids",
+    "image_url": null,
+    "sort_order": 191360823
+  },
+  {
+    "id": "8272ac6e-853c-4a8e-b23e-30fd5e0ae8bb",
+    "name": "Crutches",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Mobility Aids",
+    "image_url": null,
+    "sort_order": 191360824
+  },
+  {
+    "id": "3b08ecca-1e61-40c8-b05f-e95cdab282d2",
+    "name": "Four-Legged Walking Stick",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Mobility Aids",
+    "image_url": null,
+    "sort_order": 191360825
+  },
+  {
+    "id": "313af0b1-5460-42dc-8cd8-baffda36ae91",
+    "name": "Hand-Pedalled Mobility Tricycle",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Mobility Aids",
+    "image_url": null,
+    "sort_order": 191360826
+  },
+  {
+    "id": "6dc2b26a-c7ac-45cc-8ef8-8b61aae74620",
+    "name": "Adult Fingertip Pulse Oximeter",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Home Monitoring",
+    "image_url": null,
+    "sort_order": 191360827
+  },
+  {
+    "id": "1ee7843b-5a50-4680-bafb-e514e4e433b1",
+    "name": "Adult Fingertip Pulse Oximeter (Second Model)",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Home Monitoring",
+    "image_url": null,
+    "sort_order": 191360828
+  },
+  {
+    "id": "10505e7e-8ec1-4181-82c7-0fb8d8ff31b3",
+    "name": "Replacement Blood Pressure Monitor Cuff",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Home Monitoring",
+    "image_url": null,
+    "sort_order": 191360829
+  },
+  {
+    "id": "943695cc-ad1d-4cb8-a4a6-7ad43461db04",
+    "name": "FreeStyle Libre 2 Plus Sensor",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Home Monitoring",
+    "image_url": null,
+    "sort_order": 191360830
+  },
+  {
+    "id": "70d8ecfa-f0ea-44b3-a770-c76ad7451689",
+    "name": "Blood Glucose Test Strips",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Home Monitoring",
+    "image_url": null,
+    "sort_order": 191360831
+  },
+  {
+    "id": "2383773d-b1ac-450b-aec1-048e4d7bc456",
+    "name": "Olyset Mosquito Net",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Relief & Everyday Supplies",
+    "image_url": null,
+    "sort_order": 191360832
+  },
+  {
+    "id": "44b677a7-0b18-47ce-a11a-0f20ea5e92ec",
+    "name": "PermaNet 2.0 Mosquito Net",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Relief & Everyday Supplies",
+    "image_url": null,
+    "sort_order": 191360833
+  },
+  {
+    "id": "db89da95-7634-4a28-98be-18bafe608a4a",
+    "name": "Aquatabs 8.5 mg",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Relief & Everyday Supplies",
+    "image_url": null,
+    "sort_order": 191360834
+  },
+  {
+    "id": "dd6baa37-af73-432c-97b5-7bcec80f569a",
+    "name": "Aquatabs 33 mg",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Relief & Everyday Supplies",
+    "image_url": null,
+    "sort_order": 191360835
+  },
+  {
+    "id": "a1605509-a3fb-41d4-91c8-7f9a5376eaf8",
+    "name": "Aquatabs 67 mg",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Relief & Everyday Supplies",
+    "image_url": null,
+    "sort_order": 191360836
+  },
+  {
+    "id": "84e9b274-0f41-4684-b131-075e607be2a9",
+    "name": "Relief Foam Mattress",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Relief & Everyday Supplies",
+    "image_url": null,
+    "sort_order": 191360837
+  },
+  {
+    "id": "55cb7074-8cf7-40d2-b825-4f4a9be0bed9",
+    "name": "Relief Blanket",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Relief & Everyday Supplies",
+    "image_url": null,
+    "sort_order": 191360838
+  },
+  {
+    "id": "158fa6f0-b8cc-41f9-95a5-8c6ffd7bef8f",
+    "name": "Ready-to-Use Therapeutic Food (RUTF)",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Relief & Everyday Supplies",
+    "image_url": null,
+    "sort_order": 191360839
+  },
+  {
+    "id": "d2ae210b-a614-41f9-9826-2157ad4fb419",
+    "name": "Tarpaulin",
+    "category_slug": "monitoring-homecare",
+    "subcategory": "Relief & Everyday Supplies",
+    "image_url": null,
+    "sort_order": 191360840
+  },
+  {
+    "id": "7692029e-194c-47b2-adbf-a5c5a14a176c",
+    "name": "KissKids Mini Size 2 Baby Diapers (Pack of 10)",
+    "category_slug": "neonatal-maternity",
+    "subcategory": "Baby Care",
+    "image_url": "/catalogue-kisskids-mini-size-2.webp",
+    "sort_order": 191360841
+  },
+  {
+    "id": "461543dd-424f-45b1-b5f5-06944232452d",
+    "name": "Baby Diapers (Bale of 12 Packs)",
+    "category_slug": "neonatal-maternity",
+    "subcategory": "Baby Care",
+    "image_url": null,
+    "sort_order": 191360842
+  },
+  {
+    "id": "a9780cb7-ba92-4ee2-bbed-ea4d3f3d7e1c",
+    "name": "Baby Stroller",
+    "category_slug": "neonatal-maternity",
+    "subcategory": "Baby Care",
+    "image_url": null,
+    "sort_order": 191360843
+  },
+  {
+    "id": "3afab59a-f6ef-44db-b673-a5921d3bccd9",
+    "name": "Nasal Suction Bulb",
+    "category_slug": "neonatal-maternity",
+    "subcategory": "Baby Care",
+    "image_url": null,
+    "sort_order": 191360844
+  },
+  {
+    "id": "aab05b05-03c1-4ddd-adcc-563af24faf9c",
+    "name": "Fetal Monitor",
+    "category_slug": "neonatal-maternity",
+    "subcategory": "Maternity Equipment",
+    "image_url": null,
+    "sort_order": 191360845
+  },
+  {
+    "id": "0b7fc807-0814-48ad-83c8-41d34d1e18df",
+    "name": "HemoCue Hb 201 Hemoglobin Analyzer",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Diagnostics & Screening",
+    "image_url": null,
+    "sort_order": 191360846
+  },
+  {
+    "id": "4f896e77-4e30-403a-8b9f-e4817644993c",
+    "name": "CrAg Test",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Diagnostics & Screening",
+    "image_url": null,
+    "sort_order": 191360847
+  },
+  {
+    "id": "aaec3c95-6e8c-4ac7-a421-3756ab4f4e3b",
+    "name": "OraQuick Test",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Diagnostics & Screening",
+    "image_url": null,
+    "sort_order": 191360848
+  },
+  {
+    "id": "ca6a1961-d8b5-4f58-9f2e-04544b293898",
+    "name": "Wooden Tongue Depressors",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Diagnostics & Screening",
+    "image_url": null,
+    "sort_order": 191360849
+  },
+  {
+    "id": "1b778da3-389c-4046-a6dd-d4902907fe85",
+    "name": "Laboratory Refrigerator",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Core Lab Equipment",
+    "image_url": null,
+    "sort_order": 191360850
+  },
+  {
+    "id": "2130bc2d-ae87-4d56-b880-7dcc05d1ac20",
+    "name": "Steam Sterilizer",
+    "category_slug": "laboratory-diagnostics",
+    "subcategory": "Core Lab Equipment",
+    "image_url": null,
+    "sort_order": 191360851
+  },
+  {
+    "id": "58118797-d710-4e7f-9e1c-1af904381e22",
+    "name": "Absorbent Cotton Balls (500 g)",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Dressings",
+    "image_url": null,
+    "sort_order": 191360852
+  },
+  {
+    "id": "834653eb-8404-4209-92db-192e0d40c3ff",
+    "name": "Crepe Bandage (2 inches)",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Dressings",
+    "image_url": null,
+    "sort_order": 191360853
+  },
+  {
+    "id": "ed268587-1197-4287-ac62-1e0fd55d3fc7",
+    "name": "Crepe Bandage (3 inches)",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Dressings",
+    "image_url": null,
+    "sort_order": 191360854
+  },
+  {
+    "id": "15973bd5-a24d-422d-8bc5-7fd92b331319",
+    "name": "Crepe Bandage (4 inches)",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Dressings",
+    "image_url": null,
+    "sort_order": 191360855
+  },
+  {
+    "id": "c58707bb-905c-4d80-b6c3-3f609f497eac",
+    "name": "Crepe Bandage (6 inches)",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Dressings",
+    "image_url": null,
+    "sort_order": 191360856
+  },
+  {
+    "id": "2f3de892-2159-485b-8b5e-29524c5fae5b",
+    "name": "Zinc Oxide Strapping (4 inches)",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Dressings",
+    "image_url": null,
+    "sort_order": 191360857
+  },
+  {
+    "id": "2004a5d4-1e15-472d-bb03-b4ea9fdf9c50",
+    "name": "Zinc Oxide Strapping (6 inches)",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Dressings",
+    "image_url": null,
+    "sort_order": 191360858
+  },
+  {
+    "id": "c93b255f-cf26-459c-95d0-cc0e42b04b1b",
+    "name": "Blood Collection Bag",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Consumables & Disposables",
+    "image_url": null,
+    "sort_order": 191360859
+  },
+  {
+    "id": "8914cb34-c511-4836-bfe5-5856b1dda599",
+    "name": "10 mL Syringes Without Needle (Box of 100)",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Consumables & Disposables",
+    "image_url": null,
+    "sort_order": 191360860
+  },
+  {
+    "id": "b3972014-e102-45da-8728-d788a3f1d3d3",
+    "name": "Orthopedic Instrument Set",
+    "category_slug": "wound-care-dressings",
+    "subcategory": "Orthopedic Support",
+    "image_url": null,
+    "sort_order": 191360861
+  },
+  {
+    "id": "003f31ca-85d8-46aa-a8a5-3871d2b5653f",
+    "name": "Single-Crank Hospital Bed",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Hospital Beds & Bedding",
+    "image_url": null,
+    "sort_order": 191360862
+  },
+  {
+    "id": "d23660bd-98b5-4f0f-a934-cc46b1c04024",
+    "name": "Refurbished Three-Function Electric Hospital Bed",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Hospital Beds & Bedding",
+    "image_url": null,
+    "sort_order": 191360863
+  },
+  {
+    "id": "4ab15f96-37f9-4ab6-ab8d-0f0a512d32c4",
+    "name": "Ward Bed with Mattress",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Hospital Beds & Bedding",
+    "image_url": null,
+    "sort_order": 191360864
+  },
+  {
+    "id": "2f622c70-acbf-4960-9643-d124bc4f3d6d",
+    "name": "Hospital Bed Sheet",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Hospital Beds & Bedding",
+    "image_url": null,
+    "sort_order": 191360865
+  },
+  {
+    "id": "0054bae8-7520-4034-acaa-8feab8bb8c82",
+    "name": "Hospital Mattress",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Hospital Beds & Bedding",
+    "image_url": null,
+    "sort_order": 191360866
+  },
+  {
+    "id": "627aa211-6d10-4a51-a0d5-d3d9303d4d83",
+    "name": "Doctor’s Stool",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Clinic & Ward Equipment",
+    "image_url": null,
+    "sort_order": 191360867
+  },
+  {
+    "id": "5623521b-c884-4eb9-ba5d-077fcb494dd3",
+    "name": "Patient Monitor",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Clinic & Ward Equipment",
+    "image_url": null,
+    "sort_order": 191360868
+  },
+  {
+    "id": "1f4a149e-3109-4615-84d1-c310536e9eea",
+    "name": "Reverse-Osmosis Water Treatment System",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Clinic & Ward Equipment",
+    "image_url": null,
+    "sort_order": 191360869
+  },
+  {
+    "id": "efac06ee-f097-4350-909d-95a5c00e36f1",
+    "name": "Wesley Dialysis Machine",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Clinic & Ward Equipment",
+    "image_url": null,
+    "sort_order": 191360870
+  },
+  {
+    "id": "ff328b79-5660-4068-a55c-42b607b47017",
+    "name": "Hand Sanitizer (500 mL)",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Hygiene & Sanitation",
+    "image_url": null,
+    "sort_order": 191360871
+  },
+  {
+    "id": "64681a3f-ef55-41ce-b077-f860417b730e",
+    "name": "Hand Sanitizer (Other Pack Sizes)",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Hygiene & Sanitation",
+    "image_url": null,
+    "sort_order": 191360872
+  },
+  {
+    "id": "8194a0ab-e942-4ee8-979f-9ba12ad23b02",
+    "name": "Manual Soap Dispenser",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Hygiene & Sanitation",
+    "image_url": null,
+    "sort_order": 191360873
+  },
+  {
+    "id": "9c7172d4-6a84-4a7b-a264-da3487253802",
+    "name": "Bin Liners, Red, Black and Yellow (30 × 36, Pack of 100)",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Hygiene & Sanitation",
+    "image_url": null,
+    "sort_order": 191360874
+  },
+  {
+    "id": "e1f5799f-99c3-4466-9e7b-c460940e101a",
+    "name": "Pedal Bins",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Hygiene & Sanitation",
+    "image_url": null,
+    "sort_order": 191360875
+  },
+  {
+    "id": "004e1321-5838-4348-9d3a-19162a1c19eb",
+    "name": "Endozime Instrument Detergent",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Hygiene & Sanitation",
+    "image_url": null,
+    "sort_order": 191360876
+  },
+  {
+    "id": "f78dfc44-4978-48b9-87f1-8202c61c232f",
+    "name": "Dental Chair Unit",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Dental Equipment & Supplies",
+    "image_url": null,
+    "sort_order": 191360877
+  },
+  {
+    "id": "aaf773cf-c703-4972-b294-0a6ac912e658",
+    "name": "Dental Healing Light",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Dental Equipment & Supplies",
+    "image_url": null,
+    "sort_order": 191360878
+  },
+  {
+    "id": "dda4de01-e227-4d5e-b07c-379b3e4a457b",
+    "name": "Dental Napkin Roll (Bibi Roll)",
+    "category_slug": "hospital-furniture",
+    "subcategory": "Dental Equipment & Supplies",
+    "image_url": null,
+    "sort_order": 191360879
+  },
+  {
+    "id": "a0f214a2-c3f4-45e6-adf7-a14f80afbcba",
+    "name": "Anaesthetic Machine",
+    "category_slug": "theater-emergency",
+    "subcategory": "Surgical Theatre",
+    "image_url": null,
+    "sort_order": 191360880
+  },
+  {
+    "id": "8a5f69d1-a5ec-4b31-8b04-7e7b6fc697f7",
+    "name": "Anaesthetic Trolley",
+    "category_slug": "theater-emergency",
+    "subcategory": "Surgical Theatre",
+    "image_url": null,
+    "sort_order": 191360881
+  },
+  {
+    "id": "e9350d7d-063d-46c0-bec5-e5daac6235ee",
+    "name": "Surgical and Minor Procedure Instruments",
+    "category_slug": "theater-emergency",
+    "subcategory": "Surgical Theatre",
+    "image_url": null,
+    "sort_order": 191360882
+  },
+  {
+    "id": "1a1fb0bd-5d65-44e8-a57f-71346ceadf15",
+    "name": "First Aid Kit (Stocked)",
+    "category_slug": "theater-emergency",
+    "subcategory": "Emergency & Biohazard",
+    "image_url": null,
+    "sort_order": 191360883
+  },
+  {
+    "id": "ed1a8ab7-996e-4143-8f9c-aa0c37b5bfa3",
+    "name": "Survival Rescue Blanket",
+    "category_slug": "theater-emergency",
+    "subcategory": "Emergency & Biohazard",
+    "image_url": null,
+    "sort_order": 191360884
+  },
+  {
+    "id": "8192ceff-9509-4822-8e3a-e1b62ea29b4d",
+    "name": "Stretcher",
+    "category_slug": "theater-emergency",
+    "subcategory": "Emergency & Biohazard",
+    "image_url": null,
+    "sort_order": 191360885
+  },
+  {
+    "id": "657827fb-fbf3-44f8-81f5-98f81975f812",
+    "name": "Suction Machine",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Respiratory Care",
+    "image_url": null,
+    "sort_order": 191360886
+  },
+  {
+    "id": "ce59f7c1-0c4c-4537-a60d-7fb56a964447",
+    "name": "Suction Catheter",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Respiratory Care",
+    "image_url": null,
+    "sort_order": 191360887
+  },
+  {
+    "id": "8012f731-26f1-46bd-8094-4f47078dc6de",
+    "name": "Ventilator",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Respiratory Care",
+    "image_url": null,
+    "sort_order": 191360888
+  },
+  {
+    "id": "ca5d677f-5a04-41bf-99eb-41dfe99e4419",
+    "name": "Nebulizer Mask",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Respiratory Care",
+    "image_url": null,
+    "sort_order": 191360889
+  },
+  {
+    "id": "56206ee9-1619-4016-8d57-f06e23e2a2db",
+    "name": "Medical Oxygen Regulator Set with Flow Meter and Humidifier",
+    "category_slug": "respiratory-oxygen",
+    "subcategory": "Oxygen Accessories",
+    "image_url": null,
+    "sort_order": 191360890
+  },
+  {
+    "id": "06888b1b-7fa6-40b6-95ca-f2f15a482e50",
+    "name": "Motorized Ophthalmic Table",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Eye Examination & Refraction",
+    "image_url": null,
+    "sort_order": 191360891
+  },
+  {
+    "id": "7272f797-c9fc-4657-abba-58c4bdeda677",
+    "name": "Adjustable Trial Frame",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Eye Examination & Refraction",
+    "image_url": null,
+    "sort_order": 191360892
+  },
+  {
+    "id": "c36143be-e0ac-46f4-88a1-8f8d86297d56",
+    "name": "Manual Phoropter",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Eye Examination & Refraction",
+    "image_url": null,
+    "sort_order": 191360893
+  },
+  {
+    "id": "46daa2d4-fa96-4dc1-b454-afc389428514",
+    "name": "2-Step Slit Lamp",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Eye Examination & Refraction",
+    "image_url": null,
+    "sort_order": 191360894
+  },
+  {
+    "id": "a5ba519d-f737-4286-8718-968f79382421",
+    "name": "Retinoscope",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Eye Examination & Refraction",
+    "image_url": null,
+    "sort_order": 191360895
+  },
+  {
+    "id": "b6b4d74f-47ab-431c-8ec6-b823974eb6d4",
+    "name": "Ophthalmoscope",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Eye Examination & Refraction",
+    "image_url": null,
+    "sort_order": 191360896
+  },
+  {
+    "id": "9b4f3109-8901-457b-8340-29e07addb606",
+    "name": "266-Piece Trial Lens Set",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Eye Examination & Refraction",
+    "image_url": null,
+    "sort_order": 191360897
+  },
+  {
+    "id": "f7f6a0a0-47a3-46b4-b66c-072e6bffba3f",
+    "name": "Frame Heater",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Eye Examination & Refraction",
+    "image_url": null,
+    "sort_order": 191360898
+  },
+  {
+    "id": "f0d42997-2534-4ed3-853d-c1f6cde73436",
+    "name": "Illuminated Eye-Testing Chart (2.5 m)",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Eye Examination & Refraction",
+    "image_url": null,
+    "sort_order": 191360899
+  },
+  {
+    "id": "642fd845-5fa0-44ae-b00d-47f347c65d99",
+    "name": "Illuminated Eye-Testing Chart (5 m)",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Eye Examination & Refraction",
+    "image_url": null,
+    "sort_order": 191360900
+  },
+  {
+    "id": "b99daa18-1fad-49cf-b2fa-91c037d0baed",
+    "name": "KR9000 Refractometer",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Eye Examination & Refraction",
+    "image_url": null,
+    "sort_order": 191360901
+  },
+  {
+    "id": "d7e8354a-4776-48b5-8b68-3a48d15aea1e",
+    "name": "Ophthalmic Refraction Unit",
+    "category_slug": "imaging-radiology",
+    "subcategory": "Eye Examination & Refraction",
+    "image_url": null,
+    "sort_order": 191360902
+  }
+]
