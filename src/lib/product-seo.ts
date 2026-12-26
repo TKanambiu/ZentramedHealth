@@ -4,7 +4,7 @@ export const SITE_ORIGIN = "https://www.zentramedhealth.co.ke";
 export const canonical = (path: string) => ({ rel: "canonical", href: SITE_ORIGIN + path });
 export const absoluteImage = (url: string) => new URL(url, SITE_ORIGIN).href;
 export type PublicProduct = {
-  id: string; name: string; category_slug: string; subcategory: string; image_url: string | null; sort_order: number;
+  id: string; name: string; category_slug: string; subcategory: string; image_url: string | null; sort_order: number; representative_photo?: boolean;
 };
 export const PUBLIC_PRODUCTS: PublicProduct[] = snapshot;
 export function productSlug(name: string, id: string) {
