@@ -2,6 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
 import { CATEGORIES, type Category } from "@/data/catalogue";
 import { PUBLIC_PRODUCTS } from "@/lib/product-seo";
+import photoFallbacks from "@/data/catalogue-photo-fallbacks.json";
 
 export type DbProduct = {
   id: string;
@@ -14,6 +15,12 @@ export type DbProduct = {
   sort_order: number;
 };
 
+const verifiedOriginals: Record<string, {name: string; path: string}> = photoFallbacks;
+function originalPhoto(row: {id: string; name: string; image_url: string | null}) {
+  const original = verifiedOriginals[row.id];
+  return row.image_url || (original?.name === row.name ? original.path : null);
+}
+
 export const productsQueryKey = ["db-products"];
 
 export async function fetchDbProducts(): Promise<DbProduct[]> {
@@ -23,7 +30,7 @@ export async function fetchDbProducts(): Promise<DbProduct[]> {
     .order("sort_order", { ascending: true })
     .limit(5000);
   if (error) throw error;
-  return (data ?? []).map((r: any) => ({ ...r, price: Number(r.price), reseller: r.reseller == null ? null : Number(r.reseller) }));
+  return (data ?? []).map((r: any) => ({ ...r, image_url: originalPhoto(r), price: Number(r.price), reseller: r.reseller == null ? null : Number(r.reseller) }));
 }
 
 /** Builds categories from saved products; falls back to the built-in list when nothing is saved yet. */
