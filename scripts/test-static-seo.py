@@ -61,6 +61,9 @@ for url in urls:
         assert item and item["name"] in doc.headings, f"Product heading mismatch: {path}"
         assert len(doc.schemas) == 1 and doc.schemas[0]["@type"] == "Product" and doc.schemas[0]["name"] == item["name"] and doc.schemas[0]["url"] == url
         assert "offers" not in doc.schemas[0], "Unverified cached offers"
+        if item.get("representative_photo"):
+            assert "Representative image (not the exact stock model)" in file.read_text(), "Representative disclosure missing"
+            assert "image" not in doc.schemas[0], "Representative image must not be described as specific structured product image"
         assert any("phone=254759228552" in link for link in doc.links), f"Missing WhatsApp link: {path}"
     if path.startswith("/products/"):
         expected = [p for p in snapshot if p["category_slug"] == path.split("/")[-1]]
