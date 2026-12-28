@@ -1,8 +1,10 @@
 import { useLiveProducts } from "@/lib/live-catalogue";
-import { canonical, jsonLd, SITE_ORIGIN, PUBLIC_PRODUCTS } from "@/lib/product-seo";
+import { canonical, jsonLd, SITE_ORIGIN, PUBLIC_PRODUCTS, productSlug } from "@/lib/product-seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
+import { priorityProducts } from "@/lib/catalogue-navigation";
+import { supplyTopics } from "@/data/supply-topics";
 import { CATEGORIES, COMPANY } from "@/data/catalogue";
 import { useEffect, useRef, useState } from "react";
 import { CategoryMarquee } from "@/components/category-marquee";
@@ -37,6 +39,7 @@ export const Route = createFileRoute("/")({
 function HomePage() {
   const { data: liveProducts } = useLiveProducts();
   const listedProducts = liveProducts?.length ?? PUBLIC_PRODUCTS.length;
+  const featuredCatalogue = priorityProducts(liveProducts ?? PUBLIC_PRODUCTS);
   const [i, setI] = useState(0);
   const [loadedSlides, setLoadedSlides] = useState(() => new Set([0, 1]));
   const [svcPaused, setSvcPaused] = useState(false);
@@ -145,6 +148,25 @@ function HomePage() {
             <CategoryMarquee categories={CATEGORIES} />
           </div>
 
+        </div>
+      </section>
+
+      <section aria-labelledby="procurement-navigation-heading" className="border-y border-border bg-background py-12">
+        <div className="mx-auto max-w-7xl px-4">
+          <h2 id="procurement-navigation-heading" className="font-display text-2xl font-bold text-brand md:text-3xl">Source medical and relief supplies</h2>
+          <p className="mt-2 max-w-3xl text-sm text-muted-foreground">Browse by procurement need, compare listed models or build one enquiry covering several products. Confirm specifications, quantities and availability before ordering.</p>
+          <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_1.3fr]">
+            <div className="rounded-xl border border-border p-5">
+              <h3 className="font-display text-lg font-semibold text-brand">Procurement categories</h3>
+              <ul className="mt-3 divide-y divide-border">{supplyTopics.map(topic => <li key={topic.slug}><Link to="/supplies/$topic" params={{topic:topic.slug}} className="block py-2.5 text-sm font-semibold text-brand underline-offset-4 hover:underline">{topic.title}</Link></li>)}</ul>
+              <Link to="/buying-guides" className="mt-4 inline-block text-sm font-semibold text-brand underline underline-offset-4">Read the model buying guides</Link>
+            </div>
+            {featuredCatalogue.length>0 && <div className="rounded-xl border border-border p-5">
+              <h3 className="font-display text-lg font-semibold text-brand">Explore individual products</h3>
+              <ul className="mt-3 grid gap-3 sm:grid-cols-2">{featuredCatalogue.map(p=><li key={p.id}><Link to="/product/$productSlug" params={{productSlug:productSlug(p.name,p.id)}} className="block rounded-md border border-border bg-muted/30 p-3 text-sm font-semibold text-brand hover:underline">{p.name}</Link></li>)}</ul>
+              <Link to="/request-quote" className="mt-4 inline-flex rounded-md bg-brand px-4 py-3 text-sm font-semibold text-brand-foreground">Build a consolidated quotation</Link>
+            </div>}
+          </div>
         </div>
       </section>
 

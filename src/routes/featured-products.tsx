@@ -1,4 +1,4 @@
-import { canonical } from "@/lib/product-seo";
+import { canonical, PUBLIC_PRODUCTS, productSlug } from "@/lib/product-seo";
 import { OptimizedImage } from "@/components/optimized-image";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
@@ -6,6 +6,8 @@ import { SiteHeader, SiteFooter } from "@/components/site-chrome";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
 import { whatsappLink } from "@/lib/whatsapp";
 import { COMPANY, formatKES } from "@/data/catalogue";
+
+const wesleyCatalogueEntry = PUBLIC_PRODUCTS.find(p => p.id === "efac06ee-f097-4350-909d-95a5c00e36f1");
 
 export const Route = createFileRoute("/featured-products")({
   head: () => ({
@@ -114,6 +116,7 @@ function FeaturedProductsPage() {
                 <div className="mt-1 text-sm text-muted-foreground">Ownership transfers after 5 years · consumables agreement applies</div>
               </div>
               <Enquire product="W-T6008S Hemodialysis Placement Program" className="mt-6" />
+              {wesleyCatalogueEntry && <Link to="/product/$productSlug" params={{productSlug:productSlug(wesleyCatalogueEntry.name,wesleyCatalogueEntry.id)}} className="mt-4 inline-block text-sm font-semibold text-brand underline underline-offset-4">Wesley dialysis catalogue details and model reference</Link>}
             </div>
 
             <div className="grid gap-6 lg:col-span-7 lg:grid-cols-2">

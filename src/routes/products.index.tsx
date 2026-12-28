@@ -6,7 +6,7 @@ import { whatsappLink } from "@/lib/whatsapp";
 import { PageHero } from "./about";
 import { formatKES } from "@/data/catalogue";
 import { useLiveCategories } from "@/lib/live-catalogue";
-import { canonical } from "@/lib/product-seo";
+import { canonical, productSlug } from "@/lib/product-seo";
 import { procurementPackages } from "@/data/procurement-packages";
 import { productMatches } from "@/lib/rfq";
 import { supplyTopics } from "@/data/supply-topics";
@@ -66,10 +66,8 @@ function ProductsPage() {
             <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
               {filtered.slice(0, 24).map((p) => (
                 <Link
-                  key={p.category + p.name}
-                  to="/products/$slug"
-                  params={{ slug: p.categorySlug }}
-                  search={{ q: p.name }}
+                  key={p.id ?? p.category + p.name}
+                  {...(p.id ? {to:"/product/$productSlug" as const, params:{productSlug:productSlug(p.name,p.id)}} : {to:"/products/$slug" as const, params:{slug:p.categorySlug}, search:{q:p.name}})}
                   className="flex items-center gap-3 rounded-md bg-background p-3 text-sm transition hover:shadow"
                 >
                   {p.image ? (
