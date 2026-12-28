@@ -1,3 +1,4 @@
+import { ProcurementNavigation } from "@/components/catalogue-navigation";
 import { productMatches } from "@/lib/rfq";
 import { OptimizedImage } from "@/components/optimized-image";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
@@ -7,8 +8,8 @@ import { whatsappLink } from "@/lib/whatsapp";
 import { getCategory, COMPANY, CATEGORIES, formatKES, type Category } from "@/data/catalogue";
 import { ChevronRight, MessageCircle, Search as SearchIcon } from "lucide-react";
 import { useEffect, useState } from "react";
-import { useLiveCategories } from "@/lib/live-catalogue";
-import { canonical, productSlug } from "@/lib/product-seo";
+import { useLiveCategories, useLiveProducts } from "@/lib/live-catalogue";
+import { canonical, productSlug, PUBLIC_PRODUCTS } from "@/lib/product-seo";
 
 export const Route = createFileRoute("/products/$slug")({
   validateSearch: (s: Record<string, unknown>): { q?: string } => ({
@@ -48,6 +49,7 @@ export const Route = createFileRoute("/products/$slug")({
 function CategoryPage() {
   const { category: staticCategory } = Route.useLoaderData() as { category: Category };
   const live = useLiveCategories();
+  const { data: liveProducts } = useLiveProducts();
   const category = live.find((c) => c.slug === staticCategory.slug) ?? staticCategory;
   const { q: initialQ } = Route.useSearch();
   const [q, setQ] = useState(initialQ ?? "");
@@ -197,6 +199,7 @@ function CategoryPage() {
                 </div>
               );
             })}
+            {!query && <ProcurementNavigation rows={(liveProducts ?? PUBLIC_PRODUCTS).filter(p=>p.category_slug===category.slug)} />}
             {query &&
               category.subcategories.every(
                 (s) => s.products.filter((p) => productMatches(p.name, category.name, query)).length === 0,
