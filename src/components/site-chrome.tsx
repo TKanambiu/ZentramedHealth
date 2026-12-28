@@ -277,7 +277,8 @@ export function SiteFooter() {
       <div className="border-t border-footer-border">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-5 text-xs text-footer-muted">
           <div>© {new Date().getFullYear()} Zentramed Health. All rights reserved.</div>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-4">
+            <Link to="/returns-and-refunds" className="hover:text-footer-accent">Returns &amp; refunds</Link>
             <span>{COMPANY.social}</span>
             <span className="hidden h-3 w-px bg-footer-border sm:block" />
             <span>Nairobi · Kenya</span>
