@@ -16,6 +16,7 @@ import { Route as BuyingGuidesRouteImport } from './routes/buying-guides'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FeaturedProductsRouteImport } from './routes/featured-products'
 import { Route as RequestQuoteRouteImport } from './routes/request-quote'
+import { Route as ReturnsAndRefundsRouteImport } from './routes/returns-and-refunds'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as ProcurementPackageRouteImport } from './routes/procurement.$package'
 import { Route as ProductProductSlugRouteImport } from './routes/product.$productSlug'
@@ -58,6 +59,11 @@ const RequestQuoteRoute = RequestQuoteRouteImport.update({
   path: '/request-quote',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ReturnsAndRefundsRoute = ReturnsAndRefundsRouteImport.update({
+  id: '/returns-and-refunds',
+  path: '/returns-and-refunds',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesRoute = ServicesRouteImport.update({
   id: '/services',
   path: '/services',
@@ -97,6 +103,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/featured-products': typeof FeaturedProductsRoute
   '/request-quote': typeof RequestQuoteRoute
+  '/returns-and-refunds': typeof ReturnsAndRefundsRoute
   '/services': typeof ServicesRoute
   '/procurement/$package': typeof ProcurementPackageRoute
   '/product/$productSlug': typeof ProductProductSlugRoute
@@ -112,6 +119,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/featured-products': typeof FeaturedProductsRoute
   '/request-quote': typeof RequestQuoteRoute
+  '/returns-and-refunds': typeof ReturnsAndRefundsRoute
   '/services': typeof ServicesRoute
   '/procurement/$package': typeof ProcurementPackageRoute
   '/product/$productSlug': typeof ProductProductSlugRoute
@@ -128,6 +136,7 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/featured-products': typeof FeaturedProductsRoute
   '/request-quote': typeof RequestQuoteRoute
+  '/returns-and-refunds': typeof ReturnsAndRefundsRoute
   '/services': typeof ServicesRoute
   '/procurement/$package': typeof ProcurementPackageRoute
   '/product/$productSlug': typeof ProductProductSlugRoute
@@ -145,6 +154,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/featured-products'
     | '/request-quote'
+    | '/returns-and-refunds'
     | '/services'
     | '/procurement/$package'
     | '/product/$productSlug'
@@ -160,6 +170,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/featured-products'
     | '/request-quote'
+    | '/returns-and-refunds'
     | '/services'
     | '/procurement/$package'
     | '/product/$productSlug'
@@ -175,6 +186,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/featured-products'
     | '/request-quote'
+    | '/returns-and-refunds'
     | '/services'
     | '/procurement/$package'
     | '/product/$productSlug'
@@ -191,6 +203,7 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   FeaturedProductsRoute: typeof FeaturedProductsRoute
   RequestQuoteRoute: typeof RequestQuoteRoute
+  ReturnsAndRefundsRoute: typeof ReturnsAndRefundsRoute
   ServicesRoute: typeof ServicesRoute
   ProcurementPackageRoute: typeof ProcurementPackageRoute
   ProductProductSlugRoute: typeof ProductProductSlugRoute
@@ -250,6 +263,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RequestQuoteRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/returns-and-refunds': {
+      id: '/returns-and-refunds'
+      path: '/returns-and-refunds'
+      fullPath: '/returns-and-refunds'
+      preLoaderRoute: typeof ReturnsAndRefundsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services': {
       id: '/services'
       path: '/services'
@@ -303,6 +323,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   FeaturedProductsRoute: FeaturedProductsRoute,
   RequestQuoteRoute: RequestQuoteRoute,
+  ReturnsAndRefundsRoute: ReturnsAndRefundsRoute,
   ServicesRoute: ServicesRoute,
   ProcurementPackageRoute: ProcurementPackageRoute,
   ProductProductSlugRoute: ProductProductSlugRoute,

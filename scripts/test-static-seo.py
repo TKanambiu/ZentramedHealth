@@ -23,6 +23,7 @@ assert len([u for u in urls if "/product/" in u]) == len(snapshot), "Missing pro
 assert len([u for u in urls if "/supplies/" in u]) == 5, "Missing procurement pages"
 assert len([u for u in urls if "/procurement/" in u]) == 7, "Missing facility procurement checklists"
 assert base+"/request-quote" in urls and base+"/buying-guides" in urls, "RFQ or guide page missing from sitemap"
+assert base+"/returns-and-refunds" in urls, "Returns policy missing from sitemap"
 assert all(u.startswith(base + "/") and "?" not in u and "/admin" not in u and "/_shell" not in u for u in urls), "Non-public URL in sitemap"
 
 class Document(HTMLParser):
@@ -76,6 +77,9 @@ for url in urls:
     assert len(doc.titles) == 1 and doc.titles[0], f"Title missing: {path}"
     titles.append(doc.titles[0])
     assert doc.headings, f"No crawlable heading: {path}"
+    assert "/returns-and-refunds" in doc.links, f"Returns footer link absent: {path}"
+    if path == "/returns-and-refunds":
+        assert "/contact" in doc.links and "mailto:info@zentramedhealth.co.ke" in doc.links, "Returns contact unavailable"
     if path.startswith("/procurement/"):
         assert any(l.startswith("/request-quote?package=") for l in doc.links), f"Package quotation link missing: {path}"
     if path.startswith("/product/"):

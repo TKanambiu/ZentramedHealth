@@ -1188,5 +1188,1741 @@
         "value": "Facility-specific package"
       }
     ]
+  },
+  "a4e6aeb2-369c-4aea-9440-29b63b7b1d64": {
+    "name": "3 Ply Surgical Face Masks (Box of 50)",
+    "description": "Three-layer surgical-style face masks in a box of 50, where a purchaser can specify mask markings, fit and applicable medical or workplace requirements. Do not substitute a respirator if the procurement specification calls for a surgical mask.",
+    "specs": [
+      {
+        "label": "Construction",
+        "value": "3 ply"
+      },
+      {
+        "label": "Selling unit",
+        "value": "Box of 50"
+      },
+      {
+        "label": "Variant confirmation",
+        "value": "Mask type and applicable standard"
+      }
+    ]
+  },
+  "2ddd4730-0c89-48c4-b27a-d15a4396c6f0": {
+    "name": "Disposable Apron",
+    "description": "Disposable apron for tasks needing clothing coverage at the front of the body. Select the material and coverage length according to the workplace's splash or contamination risk; heavy-duty packaged aprons are a separate catalogue item.",
+    "specs": [
+      {
+        "label": "Product detail",
+        "value": "Single-use apron"
+      },
+      {
+        "label": "Product detail",
+        "value": "Material and length to confirm; not a rated protective garment without documentation"
+      }
+    ]
+  },
+  "2791f480-c43f-4948-9ab9-f60528b42089": {
+    "name": "Hairnet / Head Cap",
+    "description": "Disposable-headwear purchasing category for hair containment in appropriate care, catering or clean-work environments. Confirm whether the required shape is a bouffant cap or open-mesh hairnet, alongside size and packaging.",
+    "specs": [
+      {
+        "label": "Product detail",
+        "value": "Hairnet or head cap"
+      },
+      {
+        "label": "Product detail",
+        "value": "exact material and pack separately quoted"
+      }
+    ]
+  },
+  "705779d8-ff06-4e7e-bdc1-8a35573649bc": {
+    "name": "Latex Powdered Gloves",
+    "description": "Powdered natural-rubber latex glove category. Request the required size, powder status, count and intended-use marking, and ensure suitability for staff with latex sensitivities. The Antarc M and L boxed products have their own separate listings.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Latex"
+      },
+      {
+        "label": "Powder",
+        "value": "Powdered"
+      }
+    ]
+  },
+  "dcb7253a-0f7a-41ee-9411-43ebb3a15d40": {
+    "name": "Latex Powder Free Gloves",
+    "description": "Powder-free latex glove category for buyers specifying latex while excluding glove powder. Confirm wearer size, exam or surgical classification, sterile status and count. Powder-free does not mean latex-free.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Latex"
+      },
+      {
+        "label": "Powder",
+        "value": "Powder free"
+      }
+    ]
+  },
+  "c52c08ca-6d7a-40ef-8f10-6d839aec6a05": {
+    "name": "Nitrile Examination Gloves",
+    "description": "Nitrile examination gloves for appropriate examination use as indicated on the supplied packaging. Confirm the specific size, material composition, examination documentation and whether the pack is described as sterile or non-sterile.",
+    "specs": [
+      {
+        "label": "Glove family",
+        "value": "Nitrile examination"
+      },
+      {
+        "label": "Variant",
+        "value": "Verify size, pack and labelling"
+      }
+    ]
+  },
+  "a0bc47e5-311a-469c-ac4f-ec837f26ea09": {
+    "name": "Sterile Gloves",
+    "description": "Glove entry identified as sterile in the catalogue. The procurement request should distinguish surgical sterile pairs from other sterile glove products and include size, material, packaging integrity and labeled shelf life.",
+    "specs": [
+      {
+        "label": "Catalogue designation",
+        "value": "Sterile gloves"
+      },
+      {
+        "label": "Confirm",
+        "value": "Surgical/examination classification and packaging"
+      }
+    ]
+  },
+  "82cf7ea9-2ddc-4696-90e2-c12ece747ea6": {
+    "name": "Absorbent Gauze (750 g)",
+    "description": "Absorbent gauze listed at 750 g, distinct from the 1,500 g gauze roll. Confirm roll or cut-piece format, plain or X-ray-detectable construction and sterile status; include the weight in purchase specifications.",
+    "specs": [
+      {
+        "label": "Weight",
+        "value": "750 g"
+      },
+      {
+        "label": "Compare",
+        "value": "1,500 g available as separate catalogue row"
+      }
+    ]
+  },
+  "70d6e12c-dc01-4d70-8bd9-dca3f719c6dc": {
+    "name": "Branula (Pink) IV Cannula",
+    "description": "Pink-coded IV cannula or branula for procurement by trained clinical personnel. The colour alone is not proof of gauge across all supply labels; verify the exact gauge, catheter length, safety configuration and original sterile package.",
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Pink"
+      },
+      {
+        "label": "Category",
+        "value": "IV cannula"
+      },
+      {
+        "label": "Confirm",
+        "value": "Gauge and length from label"
+      }
+    ]
+  },
+  "15fcd63d-1950-45a6-9803-a485acc28e75": {
+    "name": "Blood Giving Set",
+    "description": "Blood administration giving set for healthcare-facility procurement. Unlike a generic fluids infusion set, specify blood-filter configuration, regulatory labelling, connector compatibility and required package contents.",
+    "specs": [
+      {
+        "label": "Product detail",
+        "value": "Blood giving set"
+      },
+      {
+        "label": "Product detail",
+        "value": "Filter type and compatible connections must match the clinical specification"
+      }
+    ]
+  },
+  "6b236fc2-f7e1-4c10-a93c-58fe6d9a1196": {
+    "name": "5 mL Disposable Syringe",
+    "description": "Disposable syringe with a nominal 5 mL volume. Specify whether a needle is attached or supplied separately, tip style, sterile presentation and quantity in the pack; this row is not the 10 mL needle-free syringe box.",
+    "specs": [
+      {
+        "label": "Syringe capacity",
+        "value": "5 mL"
+      },
+      {
+        "label": "Type",
+        "value": "Disposable"
+      },
+      {
+        "label": "Confirm",
+        "value": "Needle/tip configuration"
+      }
+    ]
+  },
+  "ae92a886-fb28-41e7-b91f-590a996d79bd": {
+    "name": "Gypsona POP 4\"",
+    "description": "Four-inch Gypsona plaster-of-Paris bandage, in the manufacturer's casting-bandage family. The manufacturer describes Gypsona as plaster-impregnated leno-weave cloth; exact product variant, roll length and setting specification require the label.",
+    "specs": [
+      {
+        "label": "Width",
+        "value": "4 inches"
+      },
+      {
+        "label": "Manufacturer product family",
+        "value": "Gypsona plaster of Paris"
+      },
+      {
+        "label": "Reference details",
+        "value": "Plaster-impregnated woven bandage; exact variant to confirm"
+      }
+    ]
+  },
+  "67d7fa0a-ecb1-4897-adbc-18a9c8b3f88d": {
+    "name": "Gypsona POP 8\"",
+    "description": "Eight-inch Gypsona POP bandage for the wide-bandage procurement requirement specified by an orthopedic team. Its manufacturer family is a plaster-impregnated fabric casting bandage; select exact labeled roll length and variant rather than substituting four- or six-inch widths.",
+    "specs": [
+      {
+        "label": "Width",
+        "value": "8 inches"
+      },
+      {
+        "label": "Manufacturer product family",
+        "value": "Gypsona plaster of Paris"
+      },
+      {
+        "label": "Confirm",
+        "value": "Exact variant, roll length and setting class"
+      }
+    ]
+  },
+  "4e0c87a7-600b-4ba7-91eb-a9e9f683049d": {
+    "name": "Orthopedic Padding 6\"",
+    "description": "Six-inch orthopedic padding used as a distinct casting-supply item rather than a plaster bandage. Request roll length, material and cushioning specifications, with the required width included in the orthopedic purchasing list.",
+    "specs": [
+      {
+        "label": "Width",
+        "value": "6 inches"
+      },
+      {
+        "label": "Type",
+        "value": "Orthopedic padding"
+      }
+    ]
+  },
+  "f73601e0-3d58-44b0-afd4-083a5bbb5436": {
+    "name": "Orthopedic Padding 8\"",
+    "description": "Eight-inch orthopedic padding for broad-width casting-material procurement. Pair the required roll diameter/length and material with the facility's specified padding system; do not substitute the narrower six-inch catalogue row automatically.",
+    "specs": [
+      {
+        "label": "Width",
+        "value": "8 inches"
+      },
+      {
+        "label": "Type",
+        "value": "Orthopedic padding"
+      }
+    ]
+  },
+  "cee32a76-320b-419a-ac00-9e85f81b83bc": {
+    "name": "Plaster Cutter",
+    "description": "Tool for plaster or cast-removal supplies procurement. Compare manual versus powered configuration, approved blade or cutting component, maintenance and intended professional use; do not infer the instrument's mechanism from its generic catalogue name.",
+    "specs": [
+      {
+        "label": "Product detail",
+        "value": "Plaster cutter"
+      },
+      {
+        "label": "Product detail",
+        "value": "Manual or powered form to confirm"
+      }
+    ]
+  },
+  "ebee9edf-4c34-4505-a7e4-fe1e392ff675": {
+    "name": "Microscope X701",
+    "description": "Microscope identified with the X701 designation in the catalogue. Request the brand and nameplate, optical configuration, objectives, illumination and service terms before comparing it against the separately listed CX23.",
+    "specs": [
+      {
+        "label": "Product detail",
+        "value": "Catalogue model designation X701"
+      },
+      {
+        "label": "Product detail",
+        "value": "exact manufacturer and optical setup unverified"
+      }
+    ]
+  },
+  "1ecdc572-efa9-484e-8331-5f9d78e9f782": {
+    "name": "Electronic Lab Centrifuge 4000RPM",
+    "description": "Electronic laboratory centrifuge listed with a 4,000 rpm designation. Rotor radius and rotor type determine relative centrifugal force, so request the rotor, tube capacity, operating specification and safety configuration instead of comparing rpm alone.",
+    "specs": [
+      {
+        "label": "Catalogue speed designation",
+        "value": "4,000 rpm"
+      },
+      {
+        "label": "Confirm",
+        "value": "Rotor/tube setup and RCF"
+      }
+    ]
+  },
+  "5904448d-f077-4062-b052-b4ffd2eafdb0": {
+    "name": "MUAC Tape",
+    "description": "Mid-upper arm circumference (MUAC) measuring tape for appropriate nutritional-screening programmes. Procurement should identify intended age group, measurement scale, colour/threshold configuration and material; use programme-specific validated guidance rather than relying on appearance.",
+    "specs": [
+      {
+        "label": "Product detail",
+        "value": "MUAC measurement tape"
+      },
+      {
+        "label": "Product detail",
+        "value": "Age group and scale must match the programme"
+      }
+    ]
+  },
+  "2581cf6b-8c24-4991-83b9-ac368b0a4605": {
+    "name": "Fridge Thermometer",
+    "description": "Refrigerator thermometer for monitoring the temperature of a specified storage unit. Distinguish a simple display thermometer from a min/max or data-logging device, and request the calibration status and probe arrangement for the storage regime.",
+    "specs": [
+      {
+        "label": "Product detail",
+        "value": "Fridge temperature monitoring"
+      },
+      {
+        "label": "Product detail",
+        "value": "Probe, range and logging type to confirm; no cold-chain certification claim"
+      }
+    ]
+  },
+  "a3b2df91-3181-4382-92b3-92024caa1e9e": {
+    "name": "Vacutainer Tubes (Red / Yellow / Purple)",
+    "description": "Evacuated blood-collection tubes in red, yellow and purple designations. For a laboratory order, match each cap with its exact labeled additive, nominal draw volume and manufacturer reference. Closure colour alone does not establish the correct additive across systems.",
+    "specs": [
+      {
+        "label": "Catalogue variants",
+        "value": "Red, yellow, purple"
+      },
+      {
+        "label": "Verify",
+        "value": "Additive, volume, manufacturer REF"
+      }
+    ]
+  },
+  "2316ffec-0765-49d6-9b34-a0c82cccda47": {
+    "name": "Yuwell Rechargeable BP Machine",
+    "description": "Yuwell blood-pressure monitor listed in the rechargeable category. Zentramed's former Jumia record identified model YE660E with voice and XL cuff; this was deleted, so confirm the actual rechargeable model, power type and included cuff before comparing units.",
+    "specs": [
+      {
+        "label": "Brand family",
+        "value": "Yuwell"
+      },
+      {
+        "label": "Catalogue designation",
+        "value": "Rechargeable"
+      },
+      {
+        "label": "Previous separate seller listing",
+        "value": "YE660E; compatibility/configuration unverified"
+      }
+    ]
+  },
+  "41024930-7024-4b53-8037-38011e65337f": {
+    "name": "Baby Finger Oximeter",
+    "description": "Finger-style pulse oximeter listed for the baby product category, distinct from adult fingertip and handheld variants. Confirm the manufacturer-labeled age and size range, sensor fit and intended clinical use; a small device is not automatically suitable for neonates.",
+    "specs": [
+      {
+        "label": "Catalogue type",
+        "value": "Baby finger pulse oximeter"
+      },
+      {
+        "label": "Required confirmation",
+        "value": "Age suitability, sensor dimensions and model"
+      }
+    ]
+  },
+  "d2e2ecae-7703-4405-99bf-ec047f00c428": {
+    "name": "On Call Strips",
+    "description": "On Call glucose monitoring strip family for independently verified compatible meters. Previously supplied On Call Plus code-chip 50-packs are not equivalent to code-free or other On Call variants; confirm exact pack label/model, quantity and expiry.",
+    "specs": [
+      {
+        "label": "Brand family",
+        "value": "On Call"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Match exact meter family; code-chip vs code-free distinction"
+      },
+      {
+        "label": "Verify",
+        "value": "Pack count and expiry"
+      }
+    ]
+  },
+  "efcc56b2-b25b-40b2-9395-02b599323a4e": {
+    "name": "Freestyle Libre 2 CGM",
+    "description": "FreeStyle Libre 2 is Abbott's separate continuous glucose monitoring system, not the Libre 2 Plus or Libre 3 Plus models. Confirm whether this listing supplies a sensor, reader or other system component; verify regional compatibility and exact authorised labeling before purchase.",
+    "specs": [
+      {
+        "label": "Manufacturer family",
+        "value": "Abbott FreeStyle Libre 2"
+      },
+      {
+        "label": "Type",
+        "value": "Continuous glucose monitoring system"
+      },
+      {
+        "label": "Confirm",
+        "value": "Sensor/reader package and regional version"
+      }
+    ]
+  },
+  "f77c82a5-07f3-42dc-b6ff-2b9140f27355": {
+    "name": "Sibionic Continuous Glucose Monitor",
+    "description": "SIBIONICS continuous glucose monitoring product family in which distinct GS1, GS1 Eco and other versions can have different components and regional guidance. Select by exact sensor and transmitter model, app compatibility and original label; do not transfer specifications across systems.",
+    "specs": [
+      {
+        "label": "Brand family",
+        "value": "SIBIONICS"
+      },
+      {
+        "label": "Type",
+        "value": "CGM"
+      },
+      {
+        "label": "Confirm",
+        "value": "Model, sensor/transmitter configuration, regional label"
+      }
+    ]
+  },
+  "ab058e12-f21d-4b0c-a97e-22babf12c362": {
+    "name": "Oxygen Regulator",
+    "description": "Medical oxygen regulator component for professional facility procurement. Specify cylinder valve connection, inlet pressure and regulator outlet, and confirm whether a flow meter is separate. The complete regulator with humidifier bottle has its own listing.",
+    "specs": [
+      {
+        "label": "Component",
+        "value": "Oxygen regulator"
+      },
+      {
+        "label": "Not implied",
+        "value": "Flow meter or humidifier inclusion"
+      }
+    ]
+  },
+  "fdb53783-1cbb-4374-9f4d-034ff7e578c4": {
+    "name": "Ambu Bag",
+    "description": "Manual bag-valve-mask resuscitation equipment entry. Order by patient size, reusable or single-use type, compatible mask and reservoir configuration through trained clinical staff; do not assume a manufacturer brand from the commonly used product-family term.",
+    "specs": [
+      {
+        "label": "Product family",
+        "value": "Manual resuscitator / bag-valve-mask"
+      },
+      {
+        "label": "Confirm",
+        "value": "Patient size, mask and reusable status"
+      }
+    ]
+  },
+  "f9b2ed94-ee20-475f-add8-449ec5e6ecc1": {
+    "name": "5L Portable Oxygen Concentrator",
+    "description": "Portable-format oxygen concentrator listed with a 5 L designation. Match the actual rated continuous or pulse-flow performance, oxygen concentration across specified settings, power needs and supplied accessories to the clinician-prescribed requirement.",
+    "specs": [
+      {
+        "label": "Catalogue designation",
+        "value": "5 L"
+      },
+      {
+        "label": "Format",
+        "value": "Portable"
+      },
+      {
+        "label": "Verify",
+        "value": "Exact flow mode, performance and power"
+      }
+    ]
+  },
+  "6671ce1e-08a2-4c40-8e9b-cd3de6429137": {
+    "name": "7L Portable Oxygen Concentrator",
+    "description": "Oxygen concentrator in the separately listed 7 L portable-format category. Confirm rated continuous output and purity at the required operating setting, electrical supply and service arrangement; the 5 L model is not automatically interchangeable.",
+    "specs": [
+      {
+        "label": "Catalogue designation",
+        "value": "7 L"
+      },
+      {
+        "label": "Format",
+        "value": "Portable"
+      },
+      {
+        "label": "Verify",
+        "value": "Rated output, purity and power"
+      }
+    ]
+  },
+  "fe9e05b1-7c08-4b7b-b023-b0ac33807439": {
+    "name": "10L Bedside Oxygen Concentrator",
+    "description": "Bedside oxygen concentrator listed with a 10 L designation for facility and care-equipment procurement. Confirm actual prescribed oxygen demand, rated continuous output and purity, alarm configuration, utilities and service documentation with qualified staff.",
+    "specs": [
+      {
+        "label": "Catalogue designation",
+        "value": "10 L"
+      },
+      {
+        "label": "Format",
+        "value": "Bedside"
+      },
+      {
+        "label": "Verify",
+        "value": "Output, purity and alarm documentation"
+      }
+    ]
+  },
+  "5433888a-227d-4b96-9f17-6f4f28c6bed8": {
+    "name": "Oxygen Cylinder 1.36m³",
+    "description": "Medical oxygen cylinder with a catalogue capacity designation of 1.36 m³. Request the actual stamped cylinder, valve type, gas capacity reference conditions, test documentation and filled versus empty supply arrangement; do not calculate therapy duration from catalogue capacity alone.",
+    "specs": [
+      {
+        "label": "Catalogue capacity",
+        "value": "1.36 m³"
+      },
+      {
+        "label": "Confirm",
+        "value": "Stamped cylinder and gas/valve documentation"
+      }
+    ]
+  },
+  "a53e6e00-b4df-4425-82a8-42d8ed1c7a95": {
+    "name": "Oxygen Cylinder 3.4m³",
+    "description": "Medical oxygen cylinder listed in the 3.4 m³ category. Specify valve fitting, cylinder test status, transport and storage terms, gas fill and compatible regulator in the quotation to compare with the distinct smaller and larger capacities.",
+    "specs": [
+      {
+        "label": "Catalogue capacity",
+        "value": "3.4 m³"
+      },
+      {
+        "label": "Verify",
+        "value": "Gas fill and cylinder test documentation"
+      }
+    ]
+  },
+  "9d9e1a7d-aa24-437a-83a1-636fa595edcf": {
+    "name": "Oxygen Cylinder 7.0m³",
+    "description": "7.0 m³ capacity-designated oxygen cylinder for a specified oxygen supply arrangement. Confirm actual cylinder size and capacity marking, valve connection, service/test status and filled/empty sale unit before selecting it for a facility.",
+    "specs": [
+      {
+        "label": "Catalogue capacity",
+        "value": "7.0 m³"
+      },
+      {
+        "label": "Verify",
+        "value": "Actual cylinder marking and valve"
+      }
+    ]
+  },
+  "d7b0e578-9131-4537-af2a-92047ce90488": {
+    "name": "Oxygen Cylinder 8.5m³",
+    "description": "Medical oxygen cylinder in the 8.5 m³ catalogue range. The supplier quotation should establish gas capacity basis, stamped vessel details, valve/regulator interface, servicing and delivery configuration, rather than implying the same fittings as other sizes.",
+    "specs": [
+      {
+        "label": "Catalogue capacity",
+        "value": "8.5 m³"
+      },
+      {
+        "label": "Verify",
+        "value": "Vessel markings and supply configuration"
+      }
+    ]
+  },
+  "aa8f4470-de50-4dc6-b1be-adaa6506d37b": {
+    "name": "Baby Warmer with Phototherapy",
+    "description": "Combined baby-warmer and phototherapy equipment category for a neonatal facility. Confirm whether the package includes an integrated phototherapy unit or separate device, warming configuration, alarms, utilities and engineering commissioning requirements.",
+    "specs": [
+      {
+        "label": "Product detail",
+        "value": "Baby warmer and phototherapy package"
+      },
+      {
+        "label": "Product detail",
+        "value": "Exact configuration and separate accessories to verify"
+      }
+    ]
+  },
+  "56f27bdb-eb21-4243-92b4-b6716a350119": {
+    "name": "2 Crank ABS Hospital Bed",
+    "description": "Two-crank hospital bed in the ABS-designated catalogue category. Quote the required mechanical adjustment functions and exact ABS components, mattress and side-rail configuration, dimensions, caster/brake arrangement and safe load rating.",
+    "specs": [
+      {
+        "label": "Adjustment designation",
+        "value": "2 crank"
+      },
+      {
+        "label": "Catalogue variant",
+        "value": "ABS hospital bed"
+      }
+    ]
+  },
+  "e181ff41-32fc-430b-b925-0d535f0d8b88": {
+    "name": "3 Shelf Medicine Trolley",
+    "description": "Three-shelf medicine trolley for organizing and transporting supplies within healthcare facilities. The shelf count is distinct from the generic medicine trolley; specify shelf dimensions, material, edge arrangement, wheels/brakes and load rating.",
+    "specs": [
+      {
+        "label": "Shelf count",
+        "value": "3"
+      },
+      {
+        "label": "Type",
+        "value": "Medicine trolley"
+      }
+    ]
+  },
+  "2018eea9-598e-41a4-945d-107dc9de3bdc": {
+    "name": "3 Fold Ward Screen",
+    "description": "Three-panel folding ward screen for creating a movable visual partition where patient privacy is required. Confirm overall span, folded width, frame and panel material, base stability and cleaning requirements.",
+    "specs": [
+      {
+        "label": "Panel configuration",
+        "value": "3 fold"
+      },
+      {
+        "label": "Type",
+        "value": "Ward privacy screen"
+      }
+    ]
+  },
+  "2dbdd619-c779-4022-bc35-080d94bc566b": {
+    "name": "4 Fold Ward Screen",
+    "description": "Four-panel folding ward privacy screen with a distinct panel count from the three-fold unit. Request the deployed and folded dimensions, panel construction, base arrangement and cleanability for the intended ward layout.",
+    "specs": [
+      {
+        "label": "Panel configuration",
+        "value": "4 fold"
+      },
+      {
+        "label": "Type",
+        "value": "Ward privacy screen"
+      }
+    ]
+  },
+  "c136b121-e3f7-4b43-94cd-5ea438613a2e": {
+    "name": "LED Adjustable Examination Lamp",
+    "description": "Adjustable LED examination lamp for professional examination-room lighting. Select by lamp mounting, positioning range, required light output at working distance and electrical/cleaning requirements; exact illuminance or control features depend on model.",
+    "specs": [
+      {
+        "label": "Light source designation",
+        "value": "LED"
+      },
+      {
+        "label": "Design feature",
+        "value": "Adjustable"
+      }
+    ]
+  },
+  "df274e18-40ab-4cc1-87b4-b148f5e4ed95": {
+    "name": "Diathermy Machine 400W",
+    "description": "Diathermy machine in the 400 W catalogue class for biomedical procurement. Confirm whether the nameplate rating applies to a specified operating mode, the generator model, compatible electrodes and accessories, electrical safety and commissioning.",
+    "specs": [
+      {
+        "label": "Catalogue power designation",
+        "value": "400 W"
+      },
+      {
+        "label": "Confirm",
+        "value": "Mode-specific rating and compatible accessories"
+      }
+    ]
+  },
+  "77b682ce-d59e-45cd-a29b-17f6a9e1155a": {
+    "name": "Multi-use Biohazard Spill Kit",
+    "description": "Biohazard spill kit labelled multi-use in the catalogue. Quote the contents by item and quantity, absorbent capacity, appropriate PPE, containment/disposal products and guidance for replacing used components; don't assume an Ebola response kit is equivalent.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Biohazard spill kit"
+      },
+      {
+        "label": "Catalogue designation",
+        "value": "Multi-use"
+      },
+      {
+        "label": "Verify",
+        "value": "Contents and replacement schedule"
+      }
+    ]
+  },
+  "7239f3ec-72b4-4153-ae1c-2b57aaf4bc76": {
+    "name": "VINNO A3 Color Doppler Ultrasound",
+    "description": "VINNO A3 portable ultrasound model, listed as color Doppler in the catalogue. VINNO provides a model-specific product reference and directs buyers to confirm configuration with the local distributor. Include required probes, clinical applications, software and service in the quote.",
+    "specs": [
+      {
+        "label": "Manufacturer model",
+        "value": "VINNO A3"
+      },
+      {
+        "label": "Catalogue modality",
+        "value": "Color Doppler ultrasound"
+      },
+      {
+        "label": "Configuration",
+        "value": "Portable-model reference; verify supplied options"
+      }
+    ]
+  },
+  "add57552-be08-404d-bc36-5c63c6f71852": {
+    "name": "Single X-Ray Viewer",
+    "description": "Single-panel X-ray film viewer for facilities using physical radiographic films. Confirm illuminated viewing area, mounting and power type, illumination uniformity and the film format the facility needs to display.",
+    "specs": [
+      {
+        "label": "Panel designation",
+        "value": "Single"
+      },
+      {
+        "label": "Type",
+        "value": "X-ray film viewer"
+      }
+    ]
+  },
+  "dd693196-e12d-4aed-8b26-bdcc50eacd24": {
+    "name": "UPP-110HG X-Ray Thermal Paper",
+    "description": "UPP-110HG is the Sony-designated high-gloss black-and-white thermal print medium for compatible imaging printers, not an ordinary X-ray film. Sony specifies a 110 mm × 18 m roll, Type V high glossy media for listed UP-899/898/897 series printers; verify genuine package and compatibility.",
+    "specs": [
+      {
+        "label": "Manufacturer reference model",
+        "value": "UPP-110HG"
+      },
+      {
+        "label": "Manufacturer roll size",
+        "value": "110 mm × 18 m"
+      },
+      {
+        "label": "Media type",
+        "value": "A6 width, Type V high glossy black-and-white thermal media"
+      },
+      {
+        "label": "Printer reference",
+        "value": "UP-899/898/897 series; verify exact printer"
+      }
+    ]
+  },
+  "7ffa5fb1-7250-4b78-84fe-5a320d23db56": {
+    "name": "Reflective Safety Vest (Each)",
+    "description": "Individual reflective safety vest for tasks where worker visibility is required. Select required size, colour, closure, reflective-band arrangement and relevant visibility classification rather than assuming every vest meets the same safety standard.",
+    "specs": [
+      {
+        "label": "Selling unit",
+        "value": "Each"
+      },
+      {
+        "label": "Product class",
+        "value": "Reflective safety vest"
+      }
+    ]
+  },
+  "d4c0f7eb-609c-4afc-9b92-00ffc9c40ce3": {
+    "name": "White Disposable Lab Coat (Each)",
+    "description": "White disposable lab coat sold by individual piece in the catalogue. For laboratory, visitor or clean-work clothing procurement, specify garment size, material and closure and select appropriate protection rather than inferring barrier performance from colour.",
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "White"
+      },
+      {
+        "label": "Selling unit",
+        "value": "Each"
+      },
+      {
+        "label": "Use category",
+        "value": "Disposable lab coat"
+      }
+    ]
+  },
+  "42f8ee80-a003-49b3-8582-4504c9558f8c": {
+    "name": "Raincard Disposable Hooded Poncho (Each)",
+    "description": "Raincard disposable hooded rain poncho in an individual-piece format, intended as a separate lightweight rainwear product from the reusable-style hooded PVC coat category. Confirm actual size and packaging for event or workplace purchasing.",
+    "specs": [
+      {
+        "label": "Brand/designation",
+        "value": "Raincard"
+      },
+      {
+        "label": "Form",
+        "value": "Hooded disposable poncho"
+      },
+      {
+        "label": "Selling unit",
+        "value": "Each"
+      }
+    ]
+  },
+  "3d905d05-1409-4896-ac8b-1ca0fe6b7623": {
+    "name": "Dark Blue Hooded PVC Raincoat",
+    "description": "Dark-blue hooded PVC raincoat for rainwear procurement. The PVC material declaration and hood distinguish it from the disposable Raincard poncho; confirm garment sizing, length, closures and any required waterproof or workplace-standard documentation.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "PVC"
+      },
+      {
+        "label": "Colour",
+        "value": "Dark blue"
+      },
+      {
+        "label": "Design",
+        "value": "Hooded raincoat"
+      }
+    ]
+  },
+  "df092445-6b13-4eeb-af29-29c359d11c26": {
+    "name": "White Non-Woven Coverall",
+    "description": "White non-woven protective coverall category, separate from hood-and-shoe cover kits and the named Tyvek 800 J model. Confirm the exact material, sleeve/ankle design and closures; risk-specific protective classification must be supported on the actual label.",
+    "specs": [
+      {
+        "label": "Material category",
+        "value": "Non-woven"
+      },
+      {
+        "label": "Colour",
+        "value": "White"
+      }
+    ]
+  },
+  "4ed62563-dd75-4ce8-9032-3ad517fb3fa5": {
+    "name": "Heavy-Duty Disposable Apron (Pack of 100)",
+    "description": "Heavy-duty disposable apron in a 100-piece pack. It is the separately listed bulk apron variant; request the actual thickness, dimensions and material to match task-specific clothing coverage requirements.",
+    "specs": [
+      {
+        "label": "Selling unit",
+        "value": "Pack of 100"
+      },
+      {
+        "label": "Catalogue variant",
+        "value": "Heavy-duty disposable apron"
+      }
+    ]
+  },
+  "ec948f76-219a-4051-b93c-45c0050dbcdf": {
+    "name": "Reinforced Surgical Gown Pack",
+    "description": "Reinforced surgical gown pack for clinical procurement. Compare reinforced zones, labelled sterile status, gown size, wrap or towel contents and applicable barrier level; these must be confirmed by package and are not inferred from the word reinforced.",
+    "specs": [
+      {
+        "label": "Catalogue designation",
+        "value": "Reinforced surgical gown pack"
+      },
+      {
+        "label": "Confirm",
+        "value": "Size, sterile status and exact pack contents"
+      }
+    ]
+  },
+  "54021a90-8f8a-4fff-9aa6-a905a6a5215a": {
+    "name": "PPE Preparedness Kit",
+    "description": "PPE preparedness kit for procurement based on a facility's hazard-specific response plan. Request a component-by-component list with available sizes, respirator markings and applicable protective documentation; single-use wear and disposal arrangements must match the plan.",
+    "specs": [
+      {
+        "label": "Catalogue category",
+        "value": "Preparedness PPE kit"
+      },
+      {
+        "label": "Verification",
+        "value": "Exact component list, sizes and protective classifications"
+      }
+    ]
+  },
+  "37cd0fb9-484c-4c13-b873-ac1db1c0c4aa": {
+    "name": "3M Protective Ear Muffs",
+    "description": "3M hearing-protection earmuff family. Select the exact model and required attenuation data for the assessed noise exposure and ensure compatibility with helmets or other PPE; don't treat all 3M earmuffs as sharing one attenuation rating.",
+    "specs": [
+      {
+        "label": "Manufacturer family",
+        "value": "3M"
+      },
+      {
+        "label": "Type",
+        "value": "Protective earmuffs"
+      },
+      {
+        "label": "Verify",
+        "value": "Model and actual attenuation rating"
+      }
+    ]
+  },
+  "1a0108d0-3e1f-4ad4-ab75-4fc7ee89855f": {
+    "name": "Vaultex S2 Safety Shoes (Pair)",
+    "description": "Vaultex S2-labelled safety shoes in a pair format. Compare the exact manufacturer model, size, toe and sole configuration and applicable standard from the product markings; the generic safety-boot listing is separate.",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "Vaultex"
+      },
+      {
+        "label": "Catalogue model/class marking",
+        "value": "S2"
+      },
+      {
+        "label": "Selling unit",
+        "value": "Pair"
+      }
+    ]
+  },
+  "ad53b0a0-da06-42b5-8ea6-ecc581d2a0a3": {
+    "name": "Blue Disposable Shoe Covers (Pack of 100)",
+    "description": "Blue disposable shoe covers bundled in a pack of 100 pieces for appropriate indoor coverings or housekeeping procedures. Confirm material, elastic fit, individual-piece count and any required slip-resistance documentation before buying.",
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Blue"
+      },
+      {
+        "label": "Selling unit",
+        "value": "Pack of 100 pieces"
+      },
+      {
+        "label": "Type",
+        "value": "Disposable shoe covers"
+      }
+    ]
+  },
+  "5f1eb4ae-2384-4700-953a-0bc5393bb866": {
+    "name": "Red KNICKER Gauntlet Work Gloves (Pair)",
+    "description": "Red KNICKER gauntlet-style work gloves supplied in a pair format. The gauntlet design gives an extended cuff category; confirm actual material, cuff length and appropriate hazard-specific resistance documentation.",
+    "specs": [
+      {
+        "label": "Catalogue brand",
+        "value": "KNICKER"
+      },
+      {
+        "label": "Colour",
+        "value": "Red"
+      },
+      {
+        "label": "Selling unit",
+        "value": "Pair"
+      },
+      {
+        "label": "Design",
+        "value": "Gauntlet work glove"
+      }
+    ]
+  },
+  "d0bc0968-6a04-4593-9681-3b8b33cc8546": {
+    "name": "Red PVC Work Gloves (Pair)",
+    "description": "Red PVC work gloves in a pair, distinguished from reusable industrial nitrile and the KNICKER gauntlet listing. Select by exact size, cuff form and required chemical/mechanical resistance data from the label.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "PVC"
+      },
+      {
+        "label": "Colour",
+        "value": "Red"
+      },
+      {
+        "label": "Selling unit",
+        "value": "Pair"
+      }
+    ]
+  },
+  "96c461f5-1f24-4ad1-9249-4256c045ec8b": {
+    "name": "Antarc Powdered Latex Examination Gloves M (100)",
+    "description": "Antarc powdered latex examination gloves in medium size, 100 pieces per box as catalogued. Confirm lot labelling, supplied package and intended-use marking when purchasing; ensure wearer suitability for natural-rubber latex.",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "Antarc"
+      },
+      {
+        "label": "Material",
+        "value": "Powdered latex"
+      },
+      {
+        "label": "Size",
+        "value": "M / Medium"
+      },
+      {
+        "label": "Pack quantity",
+        "value": "100"
+      }
+    ]
+  },
+  "b8768fd8-6383-41fe-854e-1b6184758ccf": {
+    "name": "Antarc Powdered Latex Examination Gloves L (100)",
+    "description": "Large-size Antarc powdered latex examination gloves, 100-piece catalogue variant. Specify Large rather than Medium on institutional purchasing documents, and check the package's examination purpose, lot and applicable manufacturer documentation.",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "Antarc"
+      },
+      {
+        "label": "Material",
+        "value": "Powdered latex"
+      },
+      {
+        "label": "Size",
+        "value": "L / Large"
+      },
+      {
+        "label": "Pack quantity",
+        "value": "100"
+      }
+    ]
+  },
+  "44c4365a-f30f-4aaf-9af3-a65ce91a09fd": {
+    "name": "Disposable Nitrile Blend Gloves",
+    "description": "Disposable nitrile-blend gloves, a different material category from pure nitrile examination gloves and powdered latex gloves. Confirm the manufacturer's stated blend, size, purpose, pack contents and required performance documentation.",
+    "specs": [
+      {
+        "label": "Material designation",
+        "value": "Nitrile blend"
+      },
+      {
+        "label": "Format",
+        "value": "Disposable"
+      }
+    ]
+  },
+  "4ad69466-c776-4674-962c-2af8aed5af0b": {
+    "name": "N95 Masks (Pack of 10)",
+    "description": "N95-labelled respirator masks in a 10-piece catalogue pack. Verify the exact manufacturer model and approval markings before selecting respirators for assessed workplace hazards; do not assume this is a 3M 8210, 1860 or surgical model.",
+    "specs": [
+      {
+        "label": "Catalogue designation",
+        "value": "N95 masks"
+      },
+      {
+        "label": "Pack quantity",
+        "value": "10"
+      },
+      {
+        "label": "Verify",
+        "value": "Exact manufacturer model and markings"
+      }
+    ]
+  },
+  "0a179888-52d1-41ae-a4e0-8e82927e8a28": {
+    "name": "N95 Mask (Single)",
+    "description": "Singular N95-labelled mask entry for a one-piece quotation, separate from 10-piece packs and named 3M boxes. Confirm the actual model, original label and fit requirements before selecting it for an occupational or clinical task.",
+    "specs": [
+      {
+        "label": "Catalogue designation",
+        "value": "N95 mask"
+      },
+      {
+        "label": "Selling unit",
+        "value": "Single piece"
+      },
+      {
+        "label": "Verify",
+        "value": "Exact manufacturer and model"
+      }
+    ]
+  },
+  "946150df-aa49-49f0-a4af-0894553de4dd": {
+    "name": "Black 3-Ply Surgical Face Masks (Box of 50)",
+    "description": "Black three-layer surgical-style face masks in the 50-piece box variant. Specify colour and packaging on the purchase list and confirm manufacturer markings, dimensions and any required standard; colour does not establish protective performance.",
+    "specs": [
+      {
+        "label": "Colour",
+        "value": "Black"
+      },
+      {
+        "label": "Construction",
+        "value": "3 ply"
+      },
+      {
+        "label": "Selling unit",
+        "value": "Box of 50"
+      }
+    ]
+  },
+  "68642db4-a4c1-452a-9b31-cee1ef173be2": {
+    "name": "Pino Tex Underpads 60 × 90 cm (Pack of 30)",
+    "description": "Pino Tex absorbent underpads in the 60 × 90 cm, 30-piece catalogue format for suitable bed or surface protection. Confirm exact packaging, stated absorbency and pack count before comparing with another Pino Tex size or an adult diaper.",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "Pino Tex"
+      },
+      {
+        "label": "Dimensions",
+        "value": "60 × 90 cm"
+      },
+      {
+        "label": "Pack quantity",
+        "value": "30"
+      }
+    ]
+  },
+  "47d9dd29-ab3a-4970-bf65-f28c3de87aad": {
+    "name": "Pill Crusher",
+    "description": "Pill crusher accessory for preparing medicines only when a pharmacist or healthcare professional confirms that the exact medicine may be crushed. Identify the product mechanism and required cleaning process before buying; not the same as a tablet cutter or weekly organizer.",
+    "specs": [
+      {
+        "label": "Product detail",
+        "value": "Pill crusher accessory"
+      },
+      {
+        "label": "Product detail",
+        "value": "Confirm exact mechanism and cleaning instructions"
+      }
+    ]
+  },
+  "63966e61-422d-422b-a298-ea7285dfe8e4": {
+    "name": "Animal-Themed Mouth Patches (Pack of 30)",
+    "description": "Animal-themed adhesive mouth patches listed in packets of 30. Confirm the exact manufacturer's intended use, age limitations, ingredient/allergy information and safety warnings; no claim is made that these treat snoring, sleep apnea or another condition.",
+    "specs": [
+      {
+        "label": "Design",
+        "value": "Animal-themed patches"
+      },
+      {
+        "label": "Pack quantity",
+        "value": "30"
+      }
+    ]
+  },
+  "313af0b1-5460-42dc-8cd8-baffda36ae91": {
+    "name": "Hand-Pedalled Mobility Tricycle",
+    "description": "Hand-propelled mobility tricycle identified by a hand-pedalled drivetrain, separate from a wheelchair or ordinary foot-pedalled cycle. Appropriate fit, brake arrangement, frame/load details and accessibility should be measured with the user's mobility needs and qualified advice.",
+    "specs": [
+      {
+        "label": "Propulsion",
+        "value": "Hand-pedalled"
+      },
+      {
+        "label": "Format",
+        "value": "Mobility tricycle"
+      },
+      {
+        "label": "Verify",
+        "value": "Fit, brakes and load rating"
+      }
+    ]
+  },
+  "6dc2b26a-c7ac-45cc-8ef8-8b61aae74620": {
+    "name": "Adult Fingertip Pulse Oximeter",
+    "description": "Adult fingertip pulse oximeter for checking oxygen saturation and pulse readings in line with the product instructions. A historical Zentramed Jumia digital fingertip listing was FPO-001; this is a seller reference, not proof of the manufacturer model. Verify the current exact adult unit.",
+    "specs": [
+      {
+        "label": "Format",
+        "value": "Adult fingertip pulse oximeter"
+      },
+      {
+        "label": "Measured values",
+        "value": "SpO2 and pulse rate (product-family function)"
+      }
+    ]
+  },
+  "1ee7843b-5a50-4680-bafb-e514e4e433b1": {
+    "name": "Adult Fingertip Pulse Oximeter (Second Model)",
+    "description": "Second adult fingertip oximeter variant listed separately from the first. Compare actual manufacturer model, display and power configuration, supported finger size and labelled accuracy before choosing, instead of assuming both are equivalent.",
+    "specs": [
+      {
+        "label": "Format",
+        "value": "Adult fingertip pulse oximeter"
+      },
+      {
+        "label": "Catalogue variant",
+        "value": "Second model; exact identity to confirm"
+      }
+    ]
+  },
+  "158fa6f0-b8cc-41f9-95a5-8c6ffd7bef8f": {
+    "name": "Ready-to-Use Therapeutic Food (RUTF)",
+    "description": "Ready-to-use therapeutic food for appropriately managed nutrition programmes. A prior Zentramed product register described a carton containing 150 sachets; confirm exact manufacturer, formulation, pack and expiry, together with procurement and authorized programme requirements.",
+    "specs": [
+      {
+        "label": "Product category",
+        "value": "RUTF"
+      },
+      {
+        "label": "Historical pack reference",
+        "value": "150 sachets/carton; current pack to verify"
+      }
+    ]
+  },
+  "461543dd-424f-45b1-b5f5-06944232452d": {
+    "name": "Baby Diapers (Bale of 12 Packs)",
+    "description": "Baby-diaper bale containing 12 packs. Prior Zentramed records described packs of 10, but the actual current bale label should establish pack contents, brand, size and weight range before a wholesale order is finalized.",
+    "specs": [
+      {
+        "label": "Selling unit",
+        "value": "12 packs per bale"
+      },
+      {
+        "label": "Historical pack count",
+        "value": "10 per pack; verify actual labelled quantity"
+      }
+    ]
+  },
+  "3afab59a-f6ef-44db-b673-a5921d3bccd9": {
+    "name": "Nasal Suction Bulb",
+    "description": "Bulb-style nasal suction accessory listed for maternity and infant-care procurement. Request exact manufacturer age guidance, material and cleaning or disposal instructions; this is not an electrically powered suction machine.",
+    "specs": [
+      {
+        "label": "Mechanism category",
+        "value": "Bulb suction"
+      },
+      {
+        "label": "Verify",
+        "value": "Intended age, material and cleaning"
+      }
+    ]
+  },
+  "4f896e77-4e30-403a-8b9f-e4817644993c": {
+    "name": "CrAg Test",
+    "description": "Cryptococcal antigen test category for laboratory procurement. Identify the manufacturer reference, authorized intended use, supported specimen type, format and original expiry label before ordering; don't substitute a test solely because the screening target name matches.",
+    "specs": [
+      {
+        "label": "Test category",
+        "value": "Cryptococcal antigen (CrAg)"
+      },
+      {
+        "label": "Confirm",
+        "value": "Manufacturer REF, specimen, test format and expiry"
+      }
+    ]
+  },
+  "ca6a1961-d8b5-4f58-9f2e-04544b293898": {
+    "name": "Wooden Tongue Depressors",
+    "description": "Wooden tongue-depressor supplies for appropriate clinician-led examinations. Quote product length and width, single-use packaging and sterile status from the actual label, as both individually wrapped and bulk non-sterile presentations may differ.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Wood"
+      },
+      {
+        "label": "Product category",
+        "value": "Tongue depressor"
+      }
+    ]
+  },
+  "1b778da3-389c-4046-a6dd-d4902907fe85": {
+    "name": "Laboratory Refrigerator",
+    "description": "Laboratory refrigerator for controlled storage according to the intended material or reagent requirements. Specify volume, validated temperature range, alarm/data-logging configuration, probe mapping and service requirements; ordinary household or vaccine-storage certification cannot be inferred.",
+    "specs": [
+      {
+        "label": "Equipment family",
+        "value": "Laboratory refrigerator"
+      },
+      {
+        "label": "Verify",
+        "value": "Validated temperature range, capacity and alarms"
+      }
+    ]
+  },
+  "834653eb-8404-4209-92db-192e0d40c3ff": {
+    "name": "Crepe Bandage (2 inches)",
+    "description": "Two-inch crepe bandage for procurement where the specified width is two inches. Compare the material, length and individual packaging on the label; don't assume a compression class from the bandage name.",
+    "specs": [
+      {
+        "label": "Width",
+        "value": "2 inches"
+      },
+      {
+        "label": "Product category",
+        "value": "Crepe bandage"
+      }
+    ]
+  },
+  "ed268587-1197-4287-ac62-1e0fd55d3fc7": {
+    "name": "Crepe Bandage (3 inches)",
+    "description": "Three-inch crepe bandage in the distinct intermediate width choice. Include required roll length, material and packaging in the purchase request so the supplied bandage can be checked against the actual need.",
+    "specs": [
+      {
+        "label": "Width",
+        "value": "3 inches"
+      },
+      {
+        "label": "Product category",
+        "value": "Crepe bandage"
+      }
+    ]
+  },
+  "15973bd5-a24d-422d-8bc5-7fd92b331319": {
+    "name": "Crepe Bandage (4 inches)",
+    "description": "Four-inch crepe bandage, a different width from the two-, three- and six-inch items. Specify the required roll length, material and exact product label; the width designation is not evidence of a defined compression pressure.",
+    "specs": [
+      {
+        "label": "Width",
+        "value": "4 inches"
+      },
+      {
+        "label": "Product category",
+        "value": "Crepe bandage"
+      }
+    ]
+  },
+  "c58707bb-905c-4d80-b6c3-3f609f497eac": {
+    "name": "Crepe Bandage (6 inches)",
+    "description": "Six-inch crepe bandage for wide-format dressing and bandage procurement. Confirm actual roll length, fabric details, pack quantity and supplied labelling before ordering.",
+    "specs": [
+      {
+        "label": "Width",
+        "value": "6 inches"
+      },
+      {
+        "label": "Product category",
+        "value": "Crepe bandage"
+      }
+    ]
+  },
+  "2f3de892-2159-485b-8b5e-29524c5fae5b": {
+    "name": "Zinc Oxide Strapping (4 inches)",
+    "description": "Four-inch zinc oxide strapping in the catalogue's adhesive strapping range. A previous Zentramed post identified Crownplast 10 cm × 3.6 m strapping; verify current manufacturer, labeled size and specific pack before applying those details to this row.",
+    "specs": [
+      {
+        "label": "Width",
+        "value": "4 inches (catalogue designation)"
+      },
+      {
+        "label": "Product category",
+        "value": "Zinc oxide strapping"
+      },
+      {
+        "label": "Historical photo reference",
+        "value": "Crownplast 10 cm × 3.6 m; specific current pack unverified"
+      }
+    ]
+  },
+  "2004a5d4-1e15-472d-bb03-b4ea9fdf9c50": {
+    "name": "Zinc Oxide Strapping (6 inches)",
+    "description": "Six-inch zinc oxide strapping in a separate width option. Confirm the exact roll length, material and adhesive label for the purchase requirement; the four-inch Crownplast photo does not establish this six-inch product's manufacturer or roll length.",
+    "specs": [
+      {
+        "label": "Width",
+        "value": "6 inches"
+      },
+      {
+        "label": "Product category",
+        "value": "Zinc oxide strapping"
+      }
+    ]
+  },
+  "8914cb34-c511-4836-bfe5-5856b1dda599": {
+    "name": "10 mL Syringes Without Needle (Box of 100)",
+    "description": "Ten-millilitre syringes without needles, sold in a box of 100 according to the catalogue. Specify tip style, sterile packaging and compatible procedure materials as required; needles are not included in this listed format.",
+    "specs": [
+      {
+        "label": "Capacity",
+        "value": "10 mL"
+      },
+      {
+        "label": "Needle",
+        "value": "Not included"
+      },
+      {
+        "label": "Selling unit",
+        "value": "Box of 100"
+      }
+    ]
+  },
+  "003f31ca-85d8-46aa-a8a5-3871d2b5653f": {
+    "name": "Single-Crank Hospital Bed",
+    "description": "Single-crank hospital bed for facilities seeking a mechanical-adjustment bed configuration. Confirm which section is adjustable, frame construction, rated safe load, mattress and rail inclusions; do not substitute a two-crank or electric bed by appearance.",
+    "specs": [
+      {
+        "label": "Adjustment category",
+        "value": "Single crank"
+      },
+      {
+        "label": "Mechanism",
+        "value": "Manual crank"
+      }
+    ]
+  },
+  "d23660bd-98b5-4f0f-a934-cc46b1c04024": {
+    "name": "Refurbished Three-Function Electric Hospital Bed",
+    "description": "Refurbished electric hospital bed with the catalogue's three-function designation. Determine the actual three adjustable functions, condition inspection, load rating, electrical supply, mattress and rails, testing and warranty in the proposed package.",
+    "specs": [
+      {
+        "label": "Condition",
+        "value": "Refurbished"
+      },
+      {
+        "label": "Drive",
+        "value": "Electric"
+      },
+      {
+        "label": "Catalogue function count",
+        "value": "Three"
+      }
+    ]
+  },
+  "8194a0ab-e942-4ee8-979f-9ba12ad23b02": {
+    "name": "Manual Soap Dispenser",
+    "description": "Manually operated soap dispenser for facility handwashing setups. Compare refill format, mounting, reservoir size and formulation compatibility; it is distinct from automatic sanitizer/dispenser and K9 temperature-monitoring units.",
+    "specs": [
+      {
+        "label": "Actuation",
+        "value": "Manual"
+      },
+      {
+        "label": "Type",
+        "value": "Soap dispenser"
+      }
+    ]
+  },
+  "e1f5799f-99c3-4466-9e7b-c460940e101a": {
+    "name": "Pedal Bins",
+    "description": "Foot-pedal-operated bins for suitable facility waste-handling setups. Identify volume, lining/bag dimensions, lid arrangement, material and waste-stream designation rather than assuming a uniform colour or compliance class across all bins.",
+    "specs": [
+      {
+        "label": "Actuation",
+        "value": "Pedal"
+      },
+      {
+        "label": "Confirm",
+        "value": "Capacity and waste-stream requirements"
+      }
+    ]
+  },
+  "dda4de01-e227-4d5e-b07c-379b3e4a457b": {
+    "name": "Dental Napkin Roll (Bibi Roll)",
+    "description": "Dental napkin roll, also designated Bibi roll in the catalogue, for compatible dental-clinic consumable requirements. Specify roll width, length, material and perforation arrangement when requesting packaging and quotations.",
+    "specs": [
+      {
+        "label": "Consumable type",
+        "value": "Dental napkin roll / Bibi roll"
+      }
+    ]
+  },
+  "1a1fb0bd-5d65-44e8-a57f-71346ceadf15": {
+    "name": "First Aid Kit (Stocked)",
+    "description": "First aid kit listed as stocked, distinct from the empty first aid storage box. Confirm itemized included supplies, quantities, expiry dates and standard or workplace requirements before comparing kit configurations.",
+    "specs": [
+      {
+        "label": "Catalogue designation",
+        "value": "Stocked first aid kit"
+      },
+      {
+        "label": "Verify",
+        "value": "Itemized contents and expiry"
+      }
+    ]
+  },
+  "ed1a8ab7-996e-4143-8f9c-aa0c37b5bfa3": {
+    "name": "Survival Rescue Blanket",
+    "description": "Survival rescue blanket category for emergency and relief supplies. Confirm whether the supplied blanket is foil, fabric or another construction, its dimensions and package instructions; do not confuse this item with the relief or hospital blankets.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Survival rescue blanket"
+      },
+      {
+        "label": "Verify",
+        "value": "Construction, dimensions and packaging"
+      }
+    ]
+  },
+  "ce59f7c1-0c4c-4537-a60d-7fb56a964447": {
+    "name": "Suction Catheter",
+    "description": "Medical suction catheter for appropriately trained healthcare staff. Order by exact French size, length, tip and connector configuration and manufacturer-labelled sterile status; do not infer compatibility with a suction machine solely by name.",
+    "specs": [
+      {
+        "label": "Product detail",
+        "value": "Suction catheter"
+      },
+      {
+        "label": "Product detail",
+        "value": "French size, length and connector require exact label"
+      }
+    ]
+  },
+  "ca5d677f-5a04-41bf-99eb-41dfe99e4419": {
+    "name": "Nebulizer Mask",
+    "description": "Nebulizer mask accessory for a compatible medication-nebulizer system, not the same as an oxygen mask. Confirm adult or paediatric size, cup and tubing inclusion and compatibility with the model; the compressor itself is a separate catalogue item.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Nebulizer mask"
+      },
+      {
+        "label": "Verify",
+        "value": "Size and accessory contents"
+      }
+    ]
+  },
+  "06888b1b-7fa6-40b6-95ca-f2f15a482e50": {
+    "name": "Motorized Ophthalmic Table",
+    "description": "Motorized table for mounting compatible ophthalmic instruments. Verify powered height adjustment range, worktop footprint, load capacity, controls and electrical rating against the instrument's dimensions rather than assuming universal fit.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Ophthalmic instrument table"
+      },
+      {
+        "label": "Adjustment designation",
+        "value": "Motorized"
+      }
+    ]
+  },
+  "7272f797-c9fc-4657-abba-58c4bdeda677": {
+    "name": "Adjustable Trial Frame",
+    "description": "Adjustable trial frame for use with compatible ophthalmic trial lenses by trained practitioners. Check adjustment range, lens-cell configuration, pupillary distance and compatible trial lens dimensions; representative imagery is not an exact stock specification.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Trial lens frame"
+      },
+      {
+        "label": "Designation",
+        "value": "Adjustable"
+      }
+    ]
+  },
+  "c36143be-e0ac-46f4-88a1-8f8d86297d56": {
+    "name": "Manual Phoropter",
+    "description": "Manual phoropter for use by trained refraction practitioners. Quote the sphere/cylinder lens ranges, cross-cylinder setup, prism ranges, mount and compatible examination-room arrangement rather than assuming all manuals are equivalent.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Phoropter"
+      },
+      {
+        "label": "Adjustment designation",
+        "value": "Manual"
+      }
+    ]
+  },
+  "46daa2d4-fa96-4dc1-b454-afc389428514": {
+    "name": "2-Step Slit Lamp",
+    "description": "Two-step slit lamp in the catalogue's ophthalmic examination equipment range. Confirm the actual two magnification steps, optics, illumination, chinrest/table options and manufacturer documentation for the proposed unit.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Slit lamp"
+      },
+      {
+        "label": "Catalogue designation",
+        "value": "2-step"
+      }
+    ]
+  },
+  "642fd845-5fa0-44ae-b00d-47f347c65d99": {
+    "name": "Illuminated Eye-Testing Chart (5 m)",
+    "description": "Five-metre illuminated eye-testing chart for an examination room configured to the prescribed distance. Confirm chart optotypes, mounting and illumination design; separate the 5 m specification from the 2.5 m chart.",
+    "specs": [
+      {
+        "label": "Distance designation",
+        "value": "5 m"
+      },
+      {
+        "label": "Design",
+        "value": "Illuminated"
+      }
+    ]
+  },
+  "b99daa18-1fad-49cf-b2fa-91c037d0baed": {
+    "name": "KR9000 Refractometer",
+    "description": "Refractometer carrying the KR9000 designation in this catalogue, intended for professional ophthalmic equipment procurement. Request the actual manufacturer/nameplate, measurement ranges and printer or data options; do not substitute specifications from another KR-series instrument.",
+    "specs": [
+      {
+        "label": "Catalogue model designation",
+        "value": "KR9000"
+      },
+      {
+        "label": "Type",
+        "value": "Refractometer"
+      },
+      {
+        "label": "Verify",
+        "value": "Actual manufacturer"
+      }
+    ]
+  },
+  "62687946-92ab-429d-bc26-075c36a0a513": {
+    "name": "KY Lubricating Jelly",
+    "description": "K-Y lubricating jelly product family. The manufacturer documents a classic water-based jelly formulation, but pack, composition and local authorised intended use should be verified on the actual supplied tube or sachet; pharmacy and clinical variants must not be assumed identical.",
+    "specs": [
+      {
+        "label": "Brand family",
+        "value": "K-Y"
+      },
+      {
+        "label": "Manufacturer reference",
+        "value": "Classic water-based jelly"
+      },
+      {
+        "label": "Confirm",
+        "value": "Exact formulation, pack and intended-use label"
+      }
+    ]
+  },
+  "eeee824d-ebe5-44e1-8ad7-71a603e23c9d": {
+    "name": "Digital Thermometer",
+    "description": "Digital thermometer listed by individual unit in Zentramed's reseller register, with model not yet specified. Confirm measurement site, sensor/probe format, temperature scale and labelled accuracy. This entry is separate from the infrared and fridge-thermometer products.",
+    "specs": [
+      {
+        "label": "Electronic type",
+        "value": "Digital thermometer"
+      },
+      {
+        "label": "Register selling unit",
+        "value": "Individual unit"
+      },
+      {
+        "label": "Verify",
+        "value": "Measurement site and exact probe/model"
+      }
+    ]
+  },
+  "b89c7949-c614-4f83-b885-99b8a416367b": {
+    "name": "Bedside Cabinet",
+    "description": "Bedside cabinet or locker for ward furniture procurement. A blue-and-white cabinet variant was confirmed in the September product photo record and the sales unit recorded as each. Confirm that current furniture matches the pictured style and ask about dimensions, compartments, wheels and cleaning materials.",
+    "specs": [
+      {
+        "label": "Historical confirmed variant",
+        "value": "Blue and white"
+      },
+      {
+        "label": "Selling unit (register)",
+        "value": "Each"
+      },
+      {
+        "label": "Verify",
+        "value": "Actual dimensions and configuration"
+      }
+    ]
+  },
+  "bb22ffec-61ce-4d61-b135-36ef30631dc6": {
+    "name": "Ripple Mattress",
+    "description": "Ripple mattress set for appropriate clinical pressure-management support selected by a clinician. The reseller register lists a set but leaves pump and package contents to confirm. Specify whether a compatible pump, overlay, hoses and control configuration are included.",
+    "specs": [
+      {
+        "label": "Historical register format",
+        "value": "Set"
+      },
+      {
+        "label": "Confirm",
+        "value": "Pump and accessory inclusion; exact mattress dimensions"
+      }
+    ]
+  },
+  "8272ac6e-853c-4a8e-b23e-30fd5e0ae8bb": {
+    "name": "Crutches",
+    "description": "Mobility crutches procurement for walking support. Underarm and forearm/elbow formats are different and require fitting to the intended user. Specify the required type and adjustment range and whether the quote is by a single crutch or a pair; use appropriate professional fitting.",
+    "specs": [
+      {
+        "label": "Type choices to specify",
+        "value": "Underarm or forearm/elbow"
+      },
+      {
+        "label": "Selling unit",
+        "value": "Individual or pair to confirm"
+      }
+    ]
+  },
+  "d2ae210b-a614-41f9-9826-2157ad4fb419": {
+    "name": "Tarpaulin",
+    "description": "Tarpaulin supplies for cover and shelter procurement, with individual-sheet selling unit recorded in Zentramed's relief catalogue. Specify sheet dimensions in metres, fabric weight in GSM, colour and eyelet arrangement so different configurations can be priced on the same basis.",
+    "specs": [
+      {
+        "label": "Register selling unit",
+        "value": "Each"
+      },
+      {
+        "label": "Procurement measurements",
+        "value": "Metre dimensions and GSM"
+      },
+      {
+        "label": "Verify",
+        "value": "Eyelets, colour and material"
+      }
+    ]
+  },
+  "004e1321-5838-4348-9d3a-19162a1c19eb": {
+    "name": "Endozime Instrument Detergent",
+    "description": "Ruhof Endozime instrument-cleaning detergent family for facility instrument reprocessing. The manufacturer offers multiple enzyme-cleaning formulations, including Endozime, AW and AW Plus, so the exact product must match instrument compatibility and the manufacturer's instructions. Detergent is a cleaning stage, not a sterilizer.",
+    "specs": [
+      {
+        "label": "Brand family",
+        "value": "Ruhof Endozime"
+      },
+      {
+        "label": "Product type",
+        "value": "Instrument cleaning detergent"
+      },
+      {
+        "label": "Confirm",
+        "value": "Exact formulation and concentrate/pack format"
+      }
+    ]
+  },
+  "f78dfc44-4978-48b9-87f1-8202c61c232f": {
+    "name": "Dental Chair Unit",
+    "description": "Dental chair unit sold by unit in the master register with components and model to confirm. Procurement should distinguish the physical chair from a complete operatory package: list the treatment delivery unit, cuspidor, light, suction and compressor only if required and explicitly confirmed in the quotation.",
+    "specs": [
+      {
+        "label": "Register selling unit",
+        "value": "Unit"
+      },
+      {
+        "label": "Verify",
+        "value": "Chair-only versus complete delivery system"
+      }
+    ]
+  },
+  "a5ba519d-f737-4286-8718-968f79382421": {
+    "name": "Retinoscope",
+    "description": "Retinoscope in the optical examination instruments catalogue, recorded by individual unit. Specify streak versus spot configuration, power arrangement and included handles or accessories for professional refraction procurement; exact manufacturer remains to be matched.",
+    "specs": [
+      {
+        "label": "Register selling unit",
+        "value": "Each"
+      },
+      {
+        "label": "Verify",
+        "value": "Streak/spot configuration and accessory set"
+      }
+    ]
+  },
+  "b6b4d74f-47ab-431c-8ec6-b823974eb6d4": {
+    "name": "Ophthalmoscope",
+    "description": "Ophthalmoscope procurement by individual unit, distinct from the combined ENT diagnostic set. Request the exact model, direct or other examination type, illumination and included handle/head accessories, and confirm the configuration with trained staff.",
+    "specs": [
+      {
+        "label": "Register selling unit",
+        "value": "Each"
+      },
+      {
+        "label": "Verify",
+        "value": "Ophthalmoscope configuration and handle/accessories"
+      }
+    ]
+  },
+  "f7f6a0a0-47a3-46b4-b66c-072e6bffba3f": {
+    "name": "Frame Heater",
+    "description": "Frame heater for an optical workshop, recorded as an individual unit. Identify the heating method, rated power and temperature-control characteristics on the actual nameplate and ensure method and materials match the frame manufacturer requirements.",
+    "specs": [
+      {
+        "label": "Register selling unit",
+        "value": "Each"
+      },
+      {
+        "label": "Verify",
+        "value": "Heater method, power, controls"
+      }
+    ]
+  },
+  "d7e8354a-4776-48b5-8b68-3a48d15aea1e": {
+    "name": "Ophthalmic Refraction Unit",
+    "description": "Ophthalmic refraction-unit package sold by unit in the register. For facility planning, identify the specific table, exam chair, instrument mounts, electrical and mechanical arrangements and any accessories quoted; a unit label does not establish these components are all included.",
+    "specs": [
+      {
+        "label": "Register selling unit",
+        "value": "Unit"
+      },
+      {
+        "label": "Confirm",
+        "value": "Exact model and package contents"
+      }
+    ]
+  },
+  "70d8ecfa-f0ea-44b3-a770-c76ad7451689": {
+    "name": "Blood Glucose Test Strips",
+    "description": "Glucose test-strip procurement category for a compatible glucose monitoring meter. The master register explicitly leaves the brand unspecified; confirm the meter's exact label, strip REF, pack size and expiry. On Call strips are a separate named catalogue entry and not a default substitute.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Blood glucose test strips"
+      },
+      {
+        "label": "Brand/model",
+        "value": "Must be specified for meter compatibility"
+      }
+    ]
   }
 }
